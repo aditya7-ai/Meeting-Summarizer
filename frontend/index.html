@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Meeting Summarizer</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --panel: #171a23;
+    --border: #2a2e3a;
+    --text: #e7e9ee;
+    --muted: #9aa0ae;
+    --accent: #6c8cff;
+    --accent-hover: #839bff;
+    --danger: #ff6b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  header {
+    padding: 28px 32px 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  header h1 { margin: 0 0 4px; font-size: 22px; }
+  header p { margin: 0; color: var(--muted); font-size: 14px; }
+  .layout {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 24px;
+    padding: 24px 32px 40px;
+    align-items: start;
+  }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .panel h2 { margin: 0 0 12px; font-size: 15px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .dropzone {
+    border: 2px dashed var(--border);
+    border-radius: 10px;
+    padding: 28px 16px;
+    text-align: center;
+    color: var(--muted);
+    cursor: pointer;
+    transition: border-color .15s;
+  }
+  .dropzone.drag { border-color: var(--accent); color: var(--text); }
+  input[type=file] { display: none; }
+  button {
+    width: 100%;
+    margin-top: 14px;
+    padding: 10px 16px;
+    background: var(--accent);
+    color: #0b0d13;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  button:hover { background: var(--accent-hover); }
+  button:disabled { background: #3a3f4d; color: var(--muted); cursor: not-allowed; }
+  .status { margin-top: 12px; font-size: 13px; color: var(--muted); min-height: 18px; }
+  .status.error { color: var(--danger); }
+  .meeting-list { list-style: none; margin: 0; padding: 0; }
+  .meeting-list li {
+    padding: 10px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .meeting-list li:hover, .meeting-list li.active { background: #1f2330; color: var(--text); }
+  .meeting-list .fname { color: var(--text); display: block; }
+  .meeting-list .fdate { font-size: 12px; }
+  .empty { color: var(--muted); font-size: 14px; padding: 12px 0; }
+  .detail h2 { font-size: 20px; margin-top: 0; }
+  .badge { display: inline-block; background: #1f2330; border: 1px solid var(--border); border-radius: 999px; padding: 3px 10px; font-size: 12px; color: var(--muted); margin-bottom: 16px; }
+  .section-title { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 22px 0 8px; }
+  .action-item { display: flex; gap: 10px; padding: 10px 12px; background: #12141c; border: 1px solid var(--border); border-radius: 8px; margin-bottom: 8px; }
+  .action-item .task { flex: 1; }
+  .action-item .meta { color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .decision-list, .transcript { background: #12141c; border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; }
+  .transcript { max-height: 260px; overflow-y: auto; font-size: 13px; line-height: 1.6; color: var(--muted); white-space: pre-wrap; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎙️ Meeting Summarizer</h1>
+  <p>Upload meeting audio → get a transcript, summary, and action items.</p>
+</header>
+
+<div class="layout">
+  <div>
+    <div class="panel">
+      <h2>Upload</h2>
+      <label class="dropzone" id="dropzone">
+        <div id="dzText">Click or drop an audio file<br /><small>.mp3, .wav, .m4a, .ogg, .flac</small></div>
+        <input type="file" id="fileInput" accept=".mp3,.wav,.m4a,.mp4,.webm,.ogg,.flac" />
+      </label>
+      <button id="uploadBtn" disabled>Upload & Summarize</button>
+      <div class="status" id="status"></div>
+    </div>
+
+    <div class="panel" style="margin-top: 20px;">
+      <h2>Past Meetings</h2>
+      <ul class="meeting-list" id="meetingList"><li class="empty">No meetings yet</li></ul>
+    </div>
+  </div>
+
+  <div class="panel detail" id="detail">
+    <div class="empty">Upload a recording or select a past meeting to see its summary here.</div>
+  </div>
+</div>
+
+<script>
+  const API_BASE = ""; // same origin (FastAPI serves this file too)
+
+  const fileInput = document.getElementById("fileInput");
+  const dropzone = document.getElementById("dropzone");
+  const dzText = document.getElementById("dzText");
+  const uploadBtn = document.getElementById("uploadBtn");
+  const statusEl = document.getElementById("status");
+  const meetingListEl = document.getElementById("meetingList");
+  const detailEl = document.getElementById("detail");
+
+  let selectedFile = null;
+
+  fileInput.addEventListener("change", () => {
+    if (fileInput.files.length) {
+      selectedFile = fileInput.files[0];
+      dzText.innerHTML = `Selected: <strong>${selectedFile.name}</strong>`;
+      uploadBtn.disabled = false;
+    }
+  });
+
+  ["dragover", "dragenter"].forEach(evt =>
+    dropzone.addEventListener(evt, e => { e.preventDefault(); dropzone.classList.add("drag"); })
+  );
+  ["dragleave", "drop"].forEach(evt =>
+    dropzone.addEventListener(evt, e => { e.preventDefault(); dropzone.classList.remove("drag"); })
+  );
+  dropzone.addEventListener("drop", e => {
+    if (e.dataTransfer.files.length) {
+      fileInput.files = e.dataTransfer.files;
+      selectedFile = e.dataTransfer.files[0];
+      dzText.innerHTML = `Selected: <strong>${selectedFile.name}</strong>`;
+      uploadBtn.disabled = false;
+    }
+  });
+
+  function setStatus(msg, isError = false) {
+    statusEl.textContent = msg;
+    statusEl.classList.toggle("error", isError);
+  }
+
+  async function uploadFile() {
+    if (!selectedFile) return;
+    uploadBtn.disabled = true;
+    setStatus("Uploading and processing… this can take a minute for longer recordings.");
+
+    const formData = new FormData();
+    formData.append("file", selectedFile);
+
+    try {
+      const res = await fetch(`${API_BASE}/api/meetings`, { method: "POST", body: formData });
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err.detail || `Request failed (${res.status})`);
+      }
+      const meeting = await res.json();
+      setStatus("Done!");
+      await loadMeetings();
+      renderDetail(meeting);
+    } catch (e) {
+      setStatus(e.message, true);
+    } finally {
+      uploadBtn.disabled = false;
+    }
+  }
+
+  uploadBtn.addEventListener("click", uploadFile);
+
+  async function loadMeetings() {
+    const res = await fetch(`${API_BASE}/api/meetings`);
+    const meetings = await res.json();
+    if (!meetings.length) {
+      meetingListEl.innerHTML = `<li class="empty">No meetings yet</li>`;
+      return;
+    }
+    meetingListEl.innerHTML = "";
+    meetings.forEach(m => {
+      const li = document.createElement("li");
+      const date = new Date(m.created_at).toLocaleString();
+      li.innerHTML = `<span class="fname">${m.filename}</span><span class="fdate">${date} · ${m.action_item_count} action item(s)</span>`;
+      li.addEventListener("click", async () => {
+        const r = await fetch(`${API_BASE}/api/meetings/${m.id}`);
+        renderDetail(await r.json());
+      });
+      meetingListEl.appendChild(li);
+    });
+  }
+
+  function renderDetail(m) {
+    const decisions = (m.key_decisions || []).map(d => `<li>${d}</li>`).join("") || "<li>None recorded</li>";
+    const actions = (m.action_items || []).map(a =>
+      `<div class="action-item"><div class="task">☐ ${a.task}</div><div class="meta">${a.owner} · ${a.due}</div></div>`
+    ).join("") || `<div class="empty">No action items found</div>`;
+
+    detailEl.innerHTML = `
+      <span class="badge">${m.filename}</span>
+      <h2>Summary</h2>
+      <p>${m.summary}</p>
+      <div class="section-title">Key Decisions</div>
+      <ul class="decision-list">${decisions}</ul>
+      <div class="section-title">Action Items</div>
+      ${actions}
+      <div class="section-title">Full Transcript</div>
+      <div class="transcript">${m.transcript || "(empty)"}</div>
+    `;
+  }
+
+  loadMeetings();
+</script>
+</body>
+</html>

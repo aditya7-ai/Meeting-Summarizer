@@ -1,0 +1,16 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+python-dotenv==1.0.1
+
+# --- LLM backend (choose based on LLM_BACKEND in .env) ---
+groq==0.11.0
+httpx<0.28
+# anthropic==0.34.2   # uncomment if you switch LLM_BACKEND to "anthropic"
+
+# --- Transcription backend (choose ONE, both are supported by the code) ---
+# Option A (default): local, free, offline after first model download
+faster-whisper==1.0.3
+
+# Option B: cloud transcription via OpenAI Whisper API (uncomment if you prefer it)
+# openai==1.51.0

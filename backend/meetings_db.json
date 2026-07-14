@@ -1,0 +1,2725 @@
+[
+  {
+    "id": "ee09dba0-15bc-4967-89f8-87f78e8fb56f",
+    "filename": "tmp_test.wav",
+    "created_at": "2026-07-14T19:26:31.184578+00:00",
+    "transcript": "",
+    "segments": [],
+    "summary": "No speech detected in the audio.",
+    "key_decisions": [],
+    "action_items": []
+  },
+  {
+    "id": "test123",
+    "filename": "x.mp3",
+    "created_at": "2026-01-01T00:00:00",
+    "summary": "s",
+    "action_items": []
+  },
+  {
+    "id": "a321c241-e5cf-4276-ab09-1a782947b4f5",
+    "filename": "meeting1.wav",
+    "created_at": "2026-07-14T19:34:44.690719+00:00",
+    "transcript": "Alice: We agreed to launch the beta next Friday. Bob will handle QA sign-off by Wednesday.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.2,
+        "text": "Alice: We agreed to launch the beta next Friday."
+      }
+    ],
+    "summary": "The team agreed on a beta launch date and assigned QA responsibility.",
+    "key_decisions": [
+      "Launch the beta next Friday"
+    ],
+    "action_items": [
+      {
+        "task": "Complete QA sign-off",
+        "owner": "Bob",
+        "due": "Wednesday"
+      }
+    ]
+  },
+  {
+    "id": "2c20af5d-8fb3-416c-82a2-7526dd40084e",
+    "filename": "Solve Any Pattern Question With This Trick!.mp3",
+    "created_at": "2026-07-14T19:42:58.561574+00:00",
+    "transcript": "Welcome back to another video and this is an important one. So before we get started, I just want to give a huge shout out to my course which is helping thousands of people. So please make sure you check out the links in the description. This video is a part of the complete data structures algorithms, interview preparation, Java bootcamp. Pause this video right now and subscribe. Why should you subscribe because I'm providing this course for free. It is one of the best courses you can do right now for free and it covers everything. I have the entire detailed agenda in the description on which date I will be uploading, which video and so far people have loved it. Our discord community has also gone like really why you know like it's 20,000, 25,000 people are in the discord channel and we only started it a month ago. Please subscribe. Please share with your friends. Join the learning in public initiative. So when you do something like when you learn something, share about it on public like on Twitter and LinkedIn use hashtag DSA with Kunal or hashtag 60 days of DSA, the Twitter bot is going to retweet it. So you can check out the Twitter bot as well. The 16 days of DSA one over there, you can see so many people are benefiting from this course. So don't miss out. Do it. Pause the video. Subscribe. Share with your friends. Like right now. Right now you have to like. Okay. Otherwise it will not work because you have to support me in providing such amazing courses and you don't even have to trust me. Just watch the you know entire comment section thousands and thousands of people are commenting. Check out the shout outs bot on Twitter. Check out our shout outs on the discord channel. Or if you want to ignore all of these things just watch the videos yourself and you will fall in love. But let's move forward with it. In today's video we're learning about patterns. So you can see some patterns over here like this is a star pattern is some triangle some other triangle. Okay. Some number triangle or whatever some half rhombus or whatever right another triangle with some spaces over here and some are glass or whatever. So by the way we have assignments as well. So assignments, nodes and discord support and everything is here. So these links and everything are in the description below make sure you check it out. I trust you that you might have subscribed till now. If you are new to the channel it will really help me in me in reaching every single student in the world. Okay. It when you subscribe and when you like it will help me in reaching so many people around the world who will benefit from this course. Because you will not find this on anywhere on YouTube or a course like this or such a complete course like this. These are not my words. These are the word of the students. Let's get started. So why are patterns important? Patterns in like programming languages like using loops. We have already learnt about loops so link in the description. So patterns are important because it enhances your thought process. In some companies like no one really asks patterns like this but you can use the problem solving skills that you have practiced via patterns in your interviews. Rarely sometimes I have heard about experiences of where patterns are asked in coding interviews. I have heard about experiences like my friend he was in a company he went to give a role of a company there they asked some pattern questions but to be quite frank no one really asks this. An interview directly no one will ask this but why is it important? Because if you are learning programming for the first time if you are learning a language or the programming you did not know about loops you don't know about variables you don't know about input output or whatever these patterns are very important to bring to build your foundation. So if you are new in programming if you know in data structures algorithms if you know in algorithms and you know all these things please make sure you focus a little bit on patterns because it is only going to help you improve your thought process. So now that we know why we are doing patterns let's look into how we can solve these. So this video is special as by the title you can see it says solve any pattern easily with this trick. You might be asking Kunal what is the trick? What is this trick that you are talking about Kunal? What is it? Tell us. Okay. Please make sure you like and subscribe and now let's look into it. So the trick on this is that I will write this down okay. So all these patterns that you may see things may look different things may look different all of these things have some things in common. I will randomly choose all these patterns and create these and it will be easily solved. There is a few steps you need to take when starting to solve these problems. I will tell you these step by step. So in this video obviously I am not going to solve all the 31 questions but I will tell you the steps with you with which you can solve let's say a thousand pattern questions. I will tell you that step. I will tell you that trick by which you can do this definitely has worked for me. Let's look into it. So the prerequisites are very simple you know we have already covered loops so the prerequisites are loops. So you should know about like loops and stuff. I think if you are so far in the playlist you might already be knowing about it. Patterns, questions, tricks, how to approach a problem. Why this trick? You can solve any problem of patterns, how to approach, okay. Part number one, run the outer for loop, run the outer for loop the number of times you are having the lines, okay. So for example if the pattern is this. So in every pattern like this you will see rows and columns, you will see rows and columns. So outer loop, because you know if I talk about matrices, we already learnt about matrices. So matrices also you have like rows and columns, outer for loop is for rows, inner for loop is for columns, very simple stuff, right. If you are not aware of it make sure you check out the arrays video, the link is in the description. Don't comment things like hey Kunal, we don't know about double for loop, Kunal we don't know about it. Why are you asking such questions when I have already covered it in the playlist. Go to the playlist, check it out, 2D arrays, I have also added timestamps, then come back to this video. We have covered it in detail how to traverse 2D array, nested for loop, still I will give a introduction over here, a little bit of hint. So as we know these are the rows, these are the columns, here in this entire pattern we have 4 rows and in first row I have 1 column, in second row I have 2 columns, in third row I have 3 columns and in fourth row I have 4 columns, you can see over here, very simple stuff. In the first row I have 1 column, 2 columns, 3 columns and 4 columns, okay. So this outer for loop, the number of lines is actually equal to number of rows. So I know that number of lines is equal to number of rows, is equal to number of times outer loop will run. That makes sense, number of times outer loop will run, let us try to see, let us try to do it till now. So if I go back, if I go back over here and I say, let us say pattern number 1, okay, I say static, void, pattern 1 and let us say I just pass an integer n over here. So let us say for n is equal to 4, let us say I wanted to do the same pattern that I just wrote on a whiteboard, so let us say n is equal to 4, what is the step number 1 to approach a problem? What is the step number 1 to approach a problem? Look at the pattern, see how many lines you have in the pattern, that many times the outer for loop will run, no problem, that is it, this is the number of times my lines will run, that is step number 1, okay, no problem, let us see step number 2, what is step number 2 for every pattern, this is not just for this one, this is for every single pattern. Step number 2 is, what is step number 2? Step number 2 basically means, how many columns are there with each row? So basically identify for every row number, how many columns are there or types of elements in the column, for example here we have star, but it might be possible that you have something like 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, so you have to identify how many columns are there, so I can say that if this is row number, if I am writing the row number over here, row number, this is let us say row number 1, row number 2, row number 3 and row number 4, in row number 1 how many columns are there, 1, in row number 2 how many columns are there, 2, in row number 3 how many columns are there, 3 and in row number 4 how many columns are there, 4, so in this particular example, number of columns for every row is equal to that row number or not, I figured it out, point number 2, point number 2 is, for every row number I identify how many columns are there and what type of columns are there, so in this case star type of columns are there, no problem we can do it, we can do it, we can apply a row number 2, so we can apply this row number 2, so row number if I am just writing it from let us say 1 and less than equal to n, no problem that is also fine, so for i is equal to 1 or if I just write it as row, for row is equal to 1, now for every row, run the column for row is equal to 1, how many columns will be there, 1, for every row r o w, how many columns will be there, r o w, so for column starts from 1, column is less than equal to row, that is it, what do I need to print, step number 3, this is like, it is included in step number 2 only, like what do you need to print, okay, or I will just mention it as a separate step, okay, never mind, because in more complex patterns it will make much more sense, so step number 3 is what do you need to print, what do you need to print, this is step number 3, that is it, this is all you need to solve all the pattern questions, that is it, here I just need to print star for every element, so what do you need to print for every element, star, no problem, we will print star, nothing major in that, I can say star, like this, I can add a space over here if you want, no problem, so what will happen is, it will save, row is equal to 1, okay, then it will run, okay, for row is equal to 1, column is equal to 1, column should be less than equal to row, means row is equal to 1, so column should be less than equal to 1, is one less than equal to 1, yes it is, print star, then column will be equal to 2, is 2 less than equal to 1, no it's not, come out of this loop, so when one line is printed, when one row is printed, we need to add a new line, one row is printed new line, second row printed new line, third row printed new line, same thing we were doing in 2D arrays questions that we did previously, whenever printing a 2D array that is what we were doing, print a new line, let's try to run this, pattern 1, let's say for n is equal to 4, three step process, very easy stuff, so simple, if you want to debug it you can, it's currently, row is equal to 1, column is equal to now, okay, 1, so for row number 1, it's going to run this interloop, interloop of column, one time only because it's running the loop row times, row is equal to 1 initially, so it will run it one times, column is equal to 1, is 1 less than equal to 1, yes it is, print star and column plus 1, column is now equal to 2, is 2 less than equal to 1, no it's not, that's why it came outside, when it came outside this for loop, it print new line, now row will be equal to 2, column again starts from 1, is 1 less than equal to 2, yes it is, okay, print star, now column is equal to 2, is 2 less than equal to 2, yes it is print star, two stars have been printed, two stars have been printed, now it will be like, row is column is equal to 3, is 3 less than equal to 2, no it's not, it will come outside of this loop and print a new line, check it is out, here it will print a new line, new line, now row will be equal to 3, it will be like, hey is a column 1 less than equal to 3, yes it is, print star, if you can see over here, it's printing star print another star, print another star, new line, print another star, print another star, another star, another star, another star, new line, now row will be equal to, 5, it's 5 less than equal to and no it's not, outer for loop will also end, program will end, that's it, very simple stuff, That's it. With these three approaches, you can solve any problem. Let's try to solve more. Actually, this is pattern number two of the assignments. I'm going to name this as pattern number two. Name this as pattern number two. No problem. Let's try to solve another problem. Let's say pattern number one. This is very simple. Step number one is what? Identify the number of rows. So number of rows is equal to n itself. Identify the number of columns. In every row, the number of columns are also n itself and step number three. What are we trying to print? We are printing star. No problem. No problem. Copy this. Paste this. Pattern number one. For every row is running n times. Every column is also running n times. That's it. That is it. That's it. Done. Start to solve some other question. Let's start to solve this question. Pattern number three. Pattern number three. Very, very easy question. Why is it easy? Because we are following these three steps. That's why it's easy. Pause this video. Try it yourself. Like, share, comment right now. Then try it. It's very important because otherwise this course will not reach around the world. I want people to know about it. And not just this video, it's a very simple video. When we do dynamic programming grass, you know, recursion and space and time complexity, object-oriented programming, development, machine learning, DevOps and all these things for free. Please comment, like, subscribe and share right now. Okay. Pause this video. Try it out. Okay. Hope you, let's see, you can come after the clap. Hopefully you tried it out. Let's try to solve it with this approach only. With this approach only. Pattern number three. So approach number one. How many times the rows are there? How many rows are there? If this is n is equal to five, then five rows are there. So outer loop will not change. Okay. How many columns are there for every row? For row is equal to one, columns are five. For row is equal to two, columns are four. For row is equal to three, columns are three. For row is equal to four, columns are two. For row is equal to five, column is one. So can I not do something like this? For every column, how many columns? Column is actually going to start from one till number of times. So, for example, yeah, that's going to the same thing. It's going to start from like one, but how many less than equal to is it going to be? It's not going to be equal to i. It's basically going to be, let's say if here i is equal to one and I need five. Okay. So basically, this is five minus i plus one. That's the thing. N minus i plus one. N minus i plus one. Let's try to run this. I will explain to you how this happened. No problem. N minus row plus one. Sorry. Run. Simple stuff. Why? Think about it. So, let's try to discuss it. Let me bring up my whiteboard. Okay. So try to just write it down and basically one more hint I can give you is in order to solve the problem is try to write down the row numbers. For example, if I'm writing one, two, three, four, row number one, two, three, four. In row number one, I have, let's say, or n is equal to four. This is the output. In row number one, I have four columns, three columns, two column and one column. So, first of all, I need to find you need to find like a formula. So, this is another important point. Try to find the formula. I will try to write it over here. Try to find the formula relating rows and columns. So, here, for example, if row number are, for row number are, it's going to be like column is equal to what? Here n is equal to four. So, this is actually equal to n plus 1 minus r. So, basically n plus 1 minus r. This is just from common sense, n plus 1 minus r. Because one more thing by which you can, initialize, you can see how, how did you know it was n plus 1 minus r? plus first is was n, n minus 1, n minus 2, n minus 3. So, this minus 1 minus 2 minus 3 is what? minus 1 minus 2 minus 3 is what? r. Okay. So, example, if you had loop running from, let's say, because for example, in this case, we are writing loop running from row is equal to 1, row is less than equal to n. You can also do row is equal to 0, row is less than n. Guys, also something you can do, example, we can do something like this, row number 0, 1, 2, 3. Now, the formula will change to n minus r. Here, it was n knows 3, 2, 1. So, n minus 0, n minus 1, n minus 2, n minus 3. What is this minus 1 minus 2 minus 3? Minus 1 is equal to what? r minus 0, r minus 2, r minus 3, 3 is also r. All right, that makes sense? Cool. Let's move on to the next question. Now, let's look into the next question, which is this one. So, here, it says that, okay, what is our first step? First step says, how many number of rows you have? No problem, co-paste, pattern, I think this is fourth? Yeah. So, it has, let's say, if this is for n is equal to 5, then 5 rows. The outer loop will run n times, outer loop is running n times, okay. Column is actually running for every row, how many columns do we have? The number of columns for this row number 1, that we have one column, row number 2, we have two column, row number 3, we have three columns. So, relationship between row and column is equal to what? r is equal to c. This should actually be equal to less than equal to row. How many number of rows you have? That many number of, what is the row number that should be equal to the number of columns in that row? This row number 4, it has four columns. But one more difference is that we are not printing star right now. What are we printing? You tell me? We are actually printing the column number, column number 1, column number 2, column number 2, column number 3, column number 1, column number 2, column number 3, column number 4. So, we are actually printing the column number itself. Let's try to run this, pattern 4. Very simple stuff. Same thing. You can add a space if you want to make it look more neat. Very simple. Pattern number 5, this is a little bit different, but it is very simple. Again, step number 1, don't be like, what do you call it? Don't be afraid of this thing. Follow the steps. Step number 1, how many number of rows do we have? How many times the rows in the outer fall loop will run? Outer fall loop will run the number of rows time. For example, this was for n is equal to 5. Then how many total number of rows do we have? 2n minus 1? 2n minus 1, because here we have 9 rows. That's fine. Pattern number 5, no problem. Static, void, pattern 5, in 10. Outer loop will run, how many times? Step number 1, figure out how many times the outer loop will run? So, it will run n minus 1 times. 2n minus 1 times. Less than 2 into n, that's it. That is it. Now, you need to figure out how many columns do we have? Let's say we have C number of columns at every row. This is the next step, right? Figure out how many columns you have at each row? Initially, let's say it's whatever, okay? It does not matter. I'm just putting some dummy value over here, okay? So, here I'm just going to say, okay, let's say this is the number of columns we have. Then for i is equal to, then print that many amount of stars, okay? No problem. Print that many amount of stars, no problem. No problem. Then print a new line over here, no problem. I'm going to rename this to row. That's it. Only thing remaining now is actually figuring out how many columns do we have at every step? How many columns we have at every step? You can see we have already done a problem like this question number 2. The problem is that this is a different part and the number of columns is changing accordingly. So, you can see that first the number of columns are increasing till n is equal to 5. Then after, for example, till i till row is equal to n, you have to add normal columns. row is equal to 1, one column, row is equal to 2 column, row is equal to 3, 3 column, no problem. So, I can say that I can say if i is actually less than equal to n, sorry, row is actually less than, or one second, let me just try to think about it. So, here I'm actually saying that it starts decreasing, it starts decreasing after the value of n. So, the value of row starts decreasing after the value of 10. Let's try to, let's try to write it on a white board and bring the formula. Everything we have done is same. Only thing remaining now is the formula that we talked about, relationship between c and r. That is something we need. Here, right now, it contains dummy value. We actually need a formula. Let's see how we can get the formula. I can also rename this if you want. Total, I can rename this to something simpler. Total columns in row. Okay, we need a formula for that. Okay, let's see how we can get it. So, the question was something like this. It says the pattern is like, what is the pattern? Let's say for n is equal to 5, pattern is something like this. 1, 2, 3, 4, 5. And after this, it will start decreasing. Okay, let's write the row numbers over here. So, let's say, this is row number 0, 1, 2, 3, 4, 5, 6, 7, and 8. Outer loop is running and minus 1 times, 9 times. That's correct. That's how we're doing 0 till, you know, less than 2 and that's fine. So, here number of columns are equal to what? Columns here is equal to what? Column here is equal to 1, 2, 3, 4, 5, 4, 3, 2, 1. These are the columns. These are the row number. We need a relationship between this. We need a relationship between this. No problem. So, I can say column at every row is going to be equal to what? We need a relationship between this. So, we know that if the row number is actually greater than n. In that case, it will be something different. Otherwise, the column number is just going to be equal to row only. But when it exceeds, when it exceeds this, in that case, what will happen? So, for example, if I take this one, here the row number is 5, for example, and let's say I take this one, here the row number is 6, for example. So, I need column number 3, here row number is 7, I need column number 2. So, I need total columns here too. So, it's actually subtracting from my total row number. It's going to be equal to columns are equal to what? How many columns do we have over here? Try to figure out brainstorm, think about it, pause the video. Column is equal to total row number that you have or in one second. Total row number that we have, no, no, no. How many do we need to delete? We can see that first. So, how many do we need to delete from here? If let's say n was equal to 5, and I'm talking about this thing. So, it should be containing like, let's say some 7 or something. So, sorry, total it should be containing at maximum n only. It can only contain like at maximum 5 only. We have to remove these 3. So, this 3, how do we get this 3? How do we get this 3? This 3 can actually be equal to equal to what? row minus n. This can be equal to row minus n. Okay, row minus n minus 1, something like that. All right. So, in this case, let's say we are ignoring 3. So, I can say this is like these are the ones that I need to ignore. So, it's going to be row minus n, row minus n minus 1, no problem, row minus n minus 1. So, 5 minus, sorry, row minus n plus 1, no minus n plus 1. So, 5, sorry, 7 minus 5, which is 2 plus 1, 3. This is what I need to remove. This is what I need to remove. From what do I need to remove this? From what do I need to remove this? My entire n, my entire n. So, this becomes what? 2 n minus, row minus 1. Let's try to write this down. Let's try to code this thing. Let's try to put it in code. So, here actually, this is equal to columns is equal to what? If I can say if my row is actually greater than n, n. In that case, it's taking what? Column is equal to n minus, sorry, 2 n, 2 into n minus row minus 1. Otherwise, it's equal to only try to print this. Very simple stuff, but here we are actually once again, it should not be minus 1, I think. There was total, okay, okay, okay. So, this was the total number of columns, but we were doing less than over here. So, either you can do less than equal to or I can remove minus 1 from here, because the columns one is also running from 0, right. So, I can remove minus 1 from here. They should work. Ta-da. Very simple. In try it for n is equal to 5, if you want. Works well. Pretty cool stuff, right. So, yeah, as you can see, very simple. Only thing is, there's a only formula we are following, the steps we are following, okay. Find the number of rows, find the relationship between row and column in each column, print that many amount of time, and print what you want to print. Let's look into another question. Let's say one more thing that can happen in questions is they will ask for some spaces. So, we'll look into these spaces thing as well, but let's try to pick up a difficult question, not difficult, but like more advanced. So, this is something you can do, triangle, something you can do, something you can do already. This is something you can do already is also fine. Let's try to solve a question that covers all of these things, okay. Let's try to solve a question that covers all of these things. Let's try to do this one, because here spaces are also covered and everything is covered, okay. Let's try to do this one. So, how many times will the outer loop will be running? If n is equal to 5, outer loop is running 2 n times, I'm just going to copy this. This is pattern number 28, 2 n times the loop is running. What is the number of columns or number of stars in every particular one? Same, same as previous, because yeah exactly the same as previous. That's correct. Pattern number 5, 1, 2, 3, 4 and 4, 3, 2, 1. That's also correct. This is also fine. Are we printing star? Yes, we are printing star only, but only thing remaining before every row, you have to print some spaces also. So, let's say you have to print some spaces, let's say int spaces, number of spaces, okay. Number of spaces is equal to something. Print that many amount of spaces, spaces, print that many amount of spaces, that's it. But how do we figure out the number of spaces? What are the number of spaces over here? So, here if n is equal to let's say, you know, what are the number of spaces here? 1, 2, 3 and 4. So, 4 spaces, 3 spaces, 2 spaces, 1 space, 0 space, 4, 3, 2, 1. So, here column is 1, spaces is 4, column is 2, spaces is 3, column is 3, spaces is 2. So, spaces is actually equal to total number of n minus columns because here total number of columns are 4 and number of spaces are 0. So, spaces can be equal to n minus c, right. Total number minus column. So, here example, columns are 5, n is 5, number of spaces is equal to what? 5 minus 5, 0, that is correct. Here columns are 4, number of spaces is equal to what? n minus 4, which is 5 minus 4, 1, that is correct. 5 minus 3, 2, 2 spaces, correct. 5 minus 2, 3, 3 spaces, correct. 5 minus 1, 4 spaces, correct. That is also correct over here because we have already figured out the number of columns in every row. We don't have to worry about this case. Here it will be the similar n minus 4, 1, 1 space, n minus 3, 2, 2 spaces, okay, no problem. Spaces is actually equal to what? n minus total columns in that row, run this. I actually did not run it. No, I did not call the function. Pattern number 28, run it. Looks good. Diamond, now you can make above ones as well. You can make this one. You can make these one, this one, this one. You can make this rhombus space one, whatever. You can make this one, this one, this one, if you want, this one, if you want, I can try, you know, help you out in this one. No problem. This is you can make, you can make this, you can make this, you can make this, this is you can make, you can make this one, you can make this one, this one also, you can make. So many patterns you can make on your own. It does not really make sense for me to, you know, do it again and again, okay. Let's try to see some other pattern if you want. Some different pattern, let's say this one, this is a different pattern. So let's say we do this one. Outer loop is, whenever it's given numbers, try not to use zero index because then you can directly use the numbers, okay. So I'll try to solve this one also, static, void, this is pattern number 30, okay. Pattern 30, in 10, no problem. Step number one, how many times the entire loop is running? If n is equal to 5, it's running 5 times. So, row starts from 1, less than equal to n, no problem. Where's the next step? Next step is equal to how many times the the loop is running columns. So here you can see column is first running from i till 1, and then it's running from 2 till i. So basically if I'm saying row, this is row is equal to 4. So it's running from 4 till 1, then 2 till row, from row number till 1, then from 2 till row number, no problem, from row number till 1, column is equal to from row number till 1, column minus minus. So like 4, 3, 2, 1, 3, 2, 1 or whatever, it's going to print the column number, and after that it's running from 2 till less than equal to row number, 2 till less than equal to 4, less than equal to 5, okay. And here column plus 1, that's it, only spaces are remaining, how many number of spaces will we have over here? This is as similar as the previous one that we did, this one, spaces in this case were equal to total n minus row, same logic that we used over here, okay. So here we have column is equal to 1, so the spaces are n minus 1, which is 4 spaces, column is equal to, you know, sorry, row number is equal to 2, so row number is equal to 1, total spaces are n minus 1, row number is equal to 2, total spaces are n minus 2, so I can say, hint, or I can just run spaces loop directly also, or space is equal to 0, space is less than, you know, n minus row, so I'll just print a space for this, I can say it's print a space for this and run it, how difficult was it, very simple. I did not add a new line, no problem, need to add a new line whenever all the loops are run, add a new line, let's try to see if we are able to make it like this, very nice, let's add a space also, so it looks prettier, and I can add an extra space over here because I'm adding spaces over here, so I need to add one space over above as well, very nice, looks much prettier, very cool, similar question you will find over here in 17, I think you can do this like on your own, yeah, so I'm just going to say copy paste, because everything is same, question number 17, so basically the idea is now it's actually running over here, it's basically going to run till, so in 17 it's running from the number of columns, the number of columns C, the number for that column, for that column, for example 1, 2, 3, 4, 3, 2, 1, that is what you want to do, if I say nc is equal to something, so it's going to start from that column number and it's going to go till that column number only, that's the only change, now we have to figure out how do we figure out this C number, okay, since we are following our rules, then this entire like outer loop will run how many times, because we did copy paste, but we have to fix a few things over here, outer loop will run 2 n times, so 2 n minus 1 times, that's why we have it over here, like you know, yeah, the 2 n over here, so it's going to run 2 n minus 1 times, that's why we have it from 1, so it's going to be like 1, 2, 3, 4, 5, 6, 7, which is equal to, yeah, that's correct, good, and it might have like, you know, one space, two space above it or whatever, you can fix that, if such things come into any pattern question or whatever, C is actually equal to what, number of like number the column, not actually the number of columns, but this particular one, 1, 2, 3, 4, 3, 2, 1, so this is similar to what we did previously, this one, this one, I explained this already, so this is actually in C is equal to, like this, and this is also going to be equal to, space is equal to n minus C, n minus column, right, so very simple stuff, right, I think that looks good, let's try to run this pattern number 17, that are very simple, like, share, subscribe, comment right now, pause the video and do it, all right, please, cool, let's look at one more question, interest, now you can solve your question, okay, don't worry, it's very simple, it's also very simple, this is an interesting question, so let's do it, pause this video, try to do it because it's sort of like a different question, it's very fun also, so try to solve it and then come back to this question, and then I will show you the actual answer, which was very, very easy, you will be like, oh, we never thought about this this way, sometimes you have to actually look for patterns in patterns, okay, let's do it, now before moving forward, I also want to share like, sometimes, you know, one or two extra lines or spaces, if that is coming in between your more readable code, and let's say, you know, obviously, they're not going to ask this in the interview, so in that case that is why I'm making exceptions over here, so example in pattern number 5, take pattern number 5 here, the number of lines are, let's say 2 and minus 1, but that's as you can see, the loop is actually running 2 n times, okay, so even though I can do it something like this, okay, and then I can start by, you know, changing something in this, but that would look very messy, so if there's like 1, 2 extra line over above, and that's totally fine, okay, that's totally cool, no problem in that, as long as you're having a good readable code, in these pattern questions, specifically, if you specifically say that, hey, no extra lines are allowed or whatever, then you can do it via your one, okay, cool, so let's do this question, for example, we have, in this question, we have, if we follow our approach only, so we can say something like, you know, total number of lines are, if here n is 4, then total number of lines are, 2 and minus 1, I can say, static, void, pattern 31, intent, 2 n minus 1, so we have to do this like the proper way, no extra lines or whatever, how many columns do we have, all number of columns is also 2 n minus 1, okay, no problem, or number of columns, okay, that's how many times we need our look to run, now at every particular index, what value do we need that you need to figure out, int, at every index is equal to let's say something, you just need to print that, what value do we need at every index, then you just need to put down, so what is the formula going to be, for row and column, that is what you need to figure out, can you see the pattern over here, everything follows the same approach, only thing you need to put your brain into is this line, what is the relationship between row column and n, that's what you need to put over here, rest everything is, what we have discussed, pause this video, think about it, then we'll come back, so in this example, let's try to think it on a different way, so for example, okay, this is so fine, so far so good, okay, true, let's say here we are having this many amount of rows, this many amount of rows, that's okay, at every index is what we need to figure out, so let's look it into a different perspective, okay, let's try this out, look at it at this perspective, okay, imagine like in order to make something simpler, here we said that for this is for n is equal to 4, right, this is for n is equal to 4, for n is equal to 4, it's actually running indices of rows and columns from 0 to 8 till 2 of n, it's running its indices, so I can make, let's say in order to make things simpler, I can say n is equal to 2 into n, just to make things simpler, okay, so if it's 4 then, you know, like this, from 0 till 2 n, it will be running, so let's try to do that, just to make things simpler, so here I'm just going to say n is equal to 2 into n and it's just going to run till equal to n, so now it's actually going to run from 0 till 8, that is exactly what we can see from the figure also, okay, very simple stuff, now you might have done a lot of things, from this pattern you can see at every index, what is it saying, what is going to come at this index, if I talk about this index, what is going to come at this index, if you try to look at it carefully, you can see that if I imagine a wall over here, at the 4 corners, I imagine a wall, just draw a wall over here, okay, so if I imagine a wall at these 4 corners, what can you see, you can see that the value, this is a very important point and this only comes with observation, okay, you can see that the value at every particular cell is actually equal to the minimum distance from all the 4 walls, take any cell, if I take this cell, if I take this cell, so what is the value of this, what is the distance of this cell from left wall, from left wall, the distance is 1, 2, 3, 4, 5, from top wall the distance is 1, 2, 3, 4, 5, 6, from right wall the distance is 1, 2, 3, from bottom wall the distance is 1 and 2, what is the minimum of all of these things, 2, that is our answer over here, very cool stuff, try anything else, let's try for this one, what will come over here, so minimum of distance from the left wall is 1, from the above wall is 1, from the right wall is 1, 2, 3, 4, 5, 6, 7, from the below wall is 1, 2, 3, 4, 5, 6, 7 also, minimum is 1, so answer will be 1 over here, similarly for 3 and 4 and whatever, now is it, isn't it simpler now or the previous question, so what are these 4 formulas that we are getting over here, if I'm talking about from the left, from the right, from up and from down, so at any cell you are at, what is the distance from the left of the wall for that cell, for the left of the wall, the distance is, I will just write it down over here, let's say, is actually not left right up down, I will write it clearly, so distances, from the left, from the right, from up and from down, you tell me, you tell me what is it, so if I'm at, if I'm at row number 6, mean I'm already down 6 times, so if I'm already down 6 times, down is going to be equal to the number of row, check for any case, if I'm talking about this one, so row number is 5 means there are 5 rows above it, 1, 2, 3, 4, 5, that's correct, so how many, sorry, what is the distance from the above wall, distance from the above wall is equal to the number of row, okay, what is the distance from the left wall, that is equal to the number of columns, so if you are at column number 3, so there are 3 over here, yeah, from the left wall, it's column, what is the distance from the right, it's going to be equal to my n means 8 minus total number of columns you have already had, okay, so if I'm talking about this thing, talking about this thing, so distance from right is 3, 8 minus, no, 1 second, what is it going to be equal to, I think it's going to be equal to n minus distance from the right wall, which column you are at, yeah, which column you are at, so I'm already ahead, like these are like 5 columns ahead, okay, so this is going to be equal to this entire, oops, sorry, sorry, sorry, so 4, n is equal to 2 into n, 0, 1, 2, 3, 4, 5, 6, 7, so basically what I'm trying to say is, I need to figure out this value, 3, this is actually equal to entire 8 minus how many far you have already come, this is nothing but columns, okay, this is nothing but columns, so actually 8 minus 5, 3, that's true, 3, so n minus columns, similarly this is equal to n minus rows, okay, so if you're at 3 over here, this should give me 3, so total number of n is 8 minus how many rows you have already come, I have come 5 rows, should you give me 3, 1, 2, 3, that's correct, yeah, minimum of all of these is the answer, minimum of all of these is the answer, let's try to code this thing, okay, so let's try to code this thing, now I'm going to say that math dot minimum of, math dot you can use this math dot minimum function, sort of a thing, it's going to call minimum for four values, okay, so two values I can just write over here, row and column, then I can write n minus row and n minus column, that is it, let's try to print this, how simple was that, print for n is equal to 4, let me add a space as well, okay, let's add a nice space it looks pretty, looks pretty good, the question is how can we make this pattern from this, just do the opposite of it, here if you are printing math dot minimum value from the ball, so if it's saying me, you know, if it's showing me 0 and 1 and whatever this is, I can just say that this is equal to original n minus 1, okay, so I can say int original n is equal to n, so I can say original n minus the minimum one, that's it, so instead of 0 it will be 4 minus 0 which is 4, instead of 1, it will be 4 minus 1 which is 3, instead of, you know, what would we have over here, over here we had 3, so instead of 3 it will be original, sorry, here we had what did we have, here we had 2, I think, 4, 3, yeah, so let's try it out, I run this, okay, so here you are getting an extra 0, but I need to do it, I had to do it like that way only, because that is the only way I could explain, you know, the distance from the ball, but now you can definitely modify it to, you know, sort of like ignore the 0 and have the number of rows as it has in this, no problem, so that's like a homework for you, now that you know the you know main concept and theorem, try to debug it, try to, you know, see how it's working internally and everything, but that's pretty much about it, all right, so you just need to change the number of rows and columns for it and change the formula a little bit maybe, all right, that's it, so isn't it cool, like we're able to solve these questions like this, so please make sure you follow these concepts, you know, the ones that I mentioned, number of rows, number of columns and what goes in every column, the formula, that's it, that's it, all right, well thanks a lot for watching, if you like this video, I want you to do a few things, okay, like I mentioned throughout this entire video, I know it might get a little annoying, but it's important so that many people can learn the truth about the courses, right, so like right now, comment, right now, like pause and comment, then after you have commented, now if you haven't subscribed already, subscribe, that's very important and next thing is in the description you can find dsa with kunal hashtag and whatever, so 60 days of dsa or dsa with kunal, if you write a tweet about it, the bot is automatically going to read, it's called learning in public, so make sure you check out the assignments as well, assignment link in the description below, so you can do the assignments, please do these things, please share, please share the good work that you're doing and please share if you're learning something new because that will create awareness, okay, so this great free course will reach as many people as it can and all your honest reviews will go over there as well, please share your honest views and please do all these things that I've just mentioned, it will really support the work that I do, I don't need any money from the students or whatever, all the courses would be free, this is the way I want you to support me, okay, so please make sure you do it right now once you have watched the video, and yeah, share about it with your friends and we will see you in the next one, bye, also check out the links in the description, you can follow us on socials, that is also going to be a big support.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 7.24,
+        "text": "Welcome back to another video and this is an important one."
+      },
+      {
+        "start": 7.24,
+        "end": 12.0,
+        "text": "So before we get started, I just want to give a huge shout out to my course which is helping"
+      },
+      {
+        "start": 12.0,
+        "end": 13.36,
+        "text": "thousands of people."
+      },
+      {
+        "start": 13.36,
+        "end": 15.88,
+        "text": "So please make sure you check out the links in the description."
+      },
+      {
+        "start": 15.88,
+        "end": 20.96,
+        "text": "This video is a part of the complete data structures algorithms, interview preparation, Java"
+      },
+      {
+        "start": 20.96,
+        "end": 21.96,
+        "text": "bootcamp."
+      },
+      {
+        "start": 21.96,
+        "end": 24.12,
+        "text": "Pause this video right now and subscribe."
+      },
+      {
+        "start": 24.12,
+        "end": 27.48,
+        "text": "Why should you subscribe because I'm providing this course for free."
+      },
+      {
+        "start": 27.48,
+        "end": 31.8,
+        "text": "It is one of the best courses you can do right now for free and it covers everything."
+      },
+      {
+        "start": 31.8,
+        "end": 36.24,
+        "text": "I have the entire detailed agenda in the description on which date I will be uploading, which video"
+      },
+      {
+        "start": 36.24,
+        "end": 38.2,
+        "text": "and so far people have loved it."
+      },
+      {
+        "start": 38.2,
+        "end": 44.480000000000004,
+        "text": "Our discord community has also gone like really why you know like it's 20,000, 25,000"
+      },
+      {
+        "start": 44.480000000000004,
+        "end": 47.56,
+        "text": "people are in the discord channel and we only started it a month ago."
+      },
+      {
+        "start": 47.56,
+        "end": 48.56,
+        "text": "Please subscribe."
+      },
+      {
+        "start": 48.56,
+        "end": 49.56,
+        "text": "Please share with your friends."
+      },
+      {
+        "start": 49.56,
+        "end": 51.84,
+        "text": "Join the learning in public initiative."
+      },
+      {
+        "start": 51.84,
+        "end": 55.6,
+        "text": "So when you do something like when you learn something, share about it on public like on Twitter"
+      },
+      {
+        "start": 55.6,
+        "end": 60.800000000000004,
+        "text": "and LinkedIn use hashtag DSA with Kunal or hashtag 60 days of DSA, the Twitter bot is going"
+      },
+      {
+        "start": 60.800000000000004,
+        "end": 61.800000000000004,
+        "text": "to retweet it."
+      },
+      {
+        "start": 61.800000000000004,
+        "end": 63.88,
+        "text": "So you can check out the Twitter bot as well."
+      },
+      {
+        "start": 63.88,
+        "end": 67.64,
+        "text": "The 16 days of DSA one over there, you can see so many people are benefiting from this"
+      },
+      {
+        "start": 67.64,
+        "end": 68.64,
+        "text": "course."
+      },
+      {
+        "start": 68.64,
+        "end": 69.64,
+        "text": "So don't miss out."
+      },
+      {
+        "start": 69.64,
+        "end": 70.64,
+        "text": "Do it."
+      },
+      {
+        "start": 70.64,
+        "end": 71.64,
+        "text": "Pause the video."
+      },
+      {
+        "start": 71.64,
+        "end": 72.64,
+        "text": "Subscribe."
+      },
+      {
+        "start": 72.64,
+        "end": 73.64,
+        "text": "Share with your friends."
+      },
+      {
+        "start": 73.64,
+        "end": 74.64,
+        "text": "Like right now."
+      },
+      {
+        "start": 74.64,
+        "end": 75.64,
+        "text": "Right now you have to like."
+      },
+      {
+        "start": 75.64,
+        "end": 76.64,
+        "text": "Okay."
+      },
+      {
+        "start": 76.64,
+        "end": 79.0,
+        "text": "Otherwise it will not work because you have to support me in providing such amazing courses"
+      },
+      {
+        "start": 79.0,
+        "end": 80.96000000000001,
+        "text": "and you don't even have to trust me."
+      },
+      {
+        "start": 80.96000000000001,
+        "end": 85.04,
+        "text": "Just watch the you know entire comment section thousands and thousands of people are commenting."
+      },
+      {
+        "start": 85.04,
+        "end": 87.96000000000001,
+        "text": "Check out the shout outs bot on Twitter."
+      },
+      {
+        "start": 87.96000000000001,
+        "end": 90.24000000000001,
+        "text": "Check out our shout outs on the discord channel."
+      },
+      {
+        "start": 90.24000000000001,
+        "end": 93.08000000000001,
+        "text": "Or if you want to ignore all of these things just watch the videos yourself and you will"
+      },
+      {
+        "start": 93.08000000000001,
+        "end": 94.08000000000001,
+        "text": "fall in love."
+      },
+      {
+        "start": 94.08000000000001,
+        "end": 95.48,
+        "text": "But let's move forward with it."
+      },
+      {
+        "start": 95.48,
+        "end": 97.16000000000001,
+        "text": "In today's video we're learning about patterns."
+      },
+      {
+        "start": 97.16000000000001,
+        "end": 101.36000000000001,
+        "text": "So you can see some patterns over here like this is a star pattern is some triangle some"
+      },
+      {
+        "start": 101.36000000000001,
+        "end": 102.36000000000001,
+        "text": "other triangle."
+      },
+      {
+        "start": 102.36000000000001,
+        "end": 103.36000000000001,
+        "text": "Okay."
+      },
+      {
+        "start": 103.36000000000001,
+        "end": 108.52000000000001,
+        "text": "Some number triangle or whatever some half rhombus or whatever right another triangle with"
+      },
+      {
+        "start": 108.52000000000001,
+        "end": 112.64000000000001,
+        "text": "some spaces over here and some are glass or whatever."
+      },
+      {
+        "start": 112.64000000000001,
+        "end": 115.0,
+        "text": "So by the way we have assignments as well."
+      },
+      {
+        "start": 115.0,
+        "end": 118.0,
+        "text": "So assignments, nodes and discord support and everything is here."
+      },
+      {
+        "start": 118.0,
+        "end": 121.12,
+        "text": "So these links and everything are in the description below make sure you check it out."
+      },
+      {
+        "start": 121.12,
+        "end": 123.36,
+        "text": "I trust you that you might have subscribed till now."
+      },
+      {
+        "start": 123.36,
+        "end": 127.6,
+        "text": "If you are new to the channel it will really help me in me in reaching every single student"
+      },
+      {
+        "start": 127.6,
+        "end": 128.6,
+        "text": "in the world."
+      },
+      {
+        "start": 128.6,
+        "end": 129.6,
+        "text": "Okay."
+      },
+      {
+        "start": 129.6,
+        "end": 134.52,
+        "text": "It when you subscribe and when you like it will help me in reaching so many people around"
+      },
+      {
+        "start": 134.52,
+        "end": 136.96,
+        "text": "the world who will benefit from this course."
+      },
+      {
+        "start": 136.96,
+        "end": 140.84,
+        "text": "Because you will not find this on anywhere on YouTube or a course like this or such a complete"
+      },
+      {
+        "start": 140.84,
+        "end": 142.04,
+        "text": "course like this."
+      },
+      {
+        "start": 142.04,
+        "end": 143.04,
+        "text": "These are not my words."
+      },
+      {
+        "start": 143.04,
+        "end": 144.44,
+        "text": "These are the word of the students."
+      },
+      {
+        "start": 144.44,
+        "end": 145.72,
+        "text": "Let's get started."
+      },
+      {
+        "start": 145.72,
+        "end": 147.4,
+        "text": "So why are patterns important?"
+      },
+      {
+        "start": 147.4,
+        "end": 151.84,
+        "text": "Patterns in like programming languages like using loops."
+      },
+      {
+        "start": 151.84,
+        "end": 154.96,
+        "text": "We have already learnt about loops so link in the description."
+      },
+      {
+        "start": 154.96,
+        "end": 159.84,
+        "text": "So patterns are important because it enhances your thought process."
+      },
+      {
+        "start": 159.84,
+        "end": 167.68,
+        "text": "In some companies like no one really asks patterns like this but you can use the problem"
+      },
+      {
+        "start": 167.68,
+        "end": 172.52,
+        "text": "solving skills that you have practiced via patterns in your interviews."
+      },
+      {
+        "start": 172.52,
+        "end": 179.96,
+        "text": "Rarely sometimes I have heard about experiences of where patterns are asked in coding interviews."
+      },
+      {
+        "start": 179.96,
+        "end": 184.36,
+        "text": "I have heard about experiences like my friend he was in a company he went to give a role"
+      },
+      {
+        "start": 184.36,
+        "end": 188.44,
+        "text": "of a company there they asked some pattern questions but to be quite frank no one really"
+      },
+      {
+        "start": 188.44,
+        "end": 189.44,
+        "text": "asks this."
+      },
+      {
+        "start": 189.44,
+        "end": 193.96,
+        "text": "An interview directly no one will ask this but why is it important?"
+      },
+      {
+        "start": 193.96,
+        "end": 197.52,
+        "text": "Because if you are learning programming for the first time if you are learning a language"
+      },
+      {
+        "start": 197.52,
+        "end": 201.84,
+        "text": "or the programming you did not know about loops you don't know about variables you don't"
+      },
+      {
+        "start": 201.84,
+        "end": 206.8,
+        "text": "know about input output or whatever these patterns are very important to bring to build"
+      },
+      {
+        "start": 206.8,
+        "end": 209.04,
+        "text": "your foundation."
+      },
+      {
+        "start": 209.04,
+        "end": 211.92000000000002,
+        "text": "So if you are new in programming if you know in data structures algorithms if you know"
+      },
+      {
+        "start": 211.92000000000002,
+        "end": 215.72,
+        "text": "in algorithms and you know all these things please make sure you focus a little bit on"
+      },
+      {
+        "start": 215.72,
+        "end": 220.0,
+        "text": "patterns because it is only going to help you improve your thought process."
+      },
+      {
+        "start": 220.0,
+        "end": 223.88,
+        "text": "So now that we know why we are doing patterns let's look into how we can solve these."
+      },
+      {
+        "start": 223.88,
+        "end": 230.2,
+        "text": "So this video is special as by the title you can see it says solve any pattern easily"
+      },
+      {
+        "start": 230.2,
+        "end": 231.2,
+        "text": "with this trick."
+      },
+      {
+        "start": 231.60000000000002,
+        "end": 233.64000000000001,
+        "text": "You might be asking Kunal what is the trick?"
+      },
+      {
+        "start": 233.64000000000001,
+        "end": 236.32000000000002,
+        "text": "What is this trick that you are talking about Kunal?"
+      },
+      {
+        "start": 236.32000000000002,
+        "end": 237.32000000000002,
+        "text": "What is it?"
+      },
+      {
+        "start": 237.32000000000002,
+        "end": 238.32000000000002,
+        "text": "Tell us."
+      },
+      {
+        "start": 238.32000000000002,
+        "end": 239.32000000000002,
+        "text": "Okay."
+      },
+      {
+        "start": 239.32000000000002,
+        "end": 242.72000000000003,
+        "text": "Please make sure you like and subscribe and now let's look into it."
+      },
+      {
+        "start": 242.72000000000003,
+        "end": 247.00000000000003,
+        "text": "So the trick on this is that I will write this down okay."
+      },
+      {
+        "start": 247.00000000000003,
+        "end": 252.28000000000003,
+        "text": "So all these patterns that you may see things may look different things may look different"
+      },
+      {
+        "start": 252.28000000000003,
+        "end": 254.72000000000003,
+        "text": "all of these things have some things in common."
+      },
+      {
+        "start": 254.72000000000003,
+        "end": 260.12,
+        "text": "I will randomly choose all these patterns and create these and it will be easily solved."
+      },
+      {
+        "start": 260.12,
+        "end": 264.28000000000003,
+        "text": "There is a few steps you need to take when starting to solve these problems."
+      },
+      {
+        "start": 264.28000000000003,
+        "end": 266.96,
+        "text": "I will tell you these step by step."
+      },
+      {
+        "start": 266.96,
+        "end": 271.46,
+        "text": "So in this video obviously I am not going to solve all the 31 questions but I will tell"
+      },
+      {
+        "start": 271.46,
+        "end": 277.32,
+        "text": "you the steps with you with which you can solve let's say a thousand pattern questions."
+      },
+      {
+        "start": 277.32,
+        "end": 278.56,
+        "text": "I will tell you that step."
+      },
+      {
+        "start": 278.56,
+        "end": 283.88,
+        "text": "I will tell you that trick by which you can do this definitely has worked for me."
+      },
+      {
+        "start": 283.88,
+        "end": 284.88,
+        "text": "Let's look into it."
+      },
+      {
+        "start": 284.88,
+        "end": 289.68,
+        "text": "So the prerequisites are very simple you know we have already covered loops so the prerequisites"
+      },
+      {
+        "start": 289.68,
+        "end": 290.68,
+        "text": "are loops."
+      },
+      {
+        "start": 290.68,
+        "end": 292.68,
+        "text": "So you should know about like loops and stuff."
+      },
+      {
+        "start": 292.68,
+        "end": 297.52,
+        "text": "I think if you are so far in the playlist you might already be knowing about it."
+      },
+      {
+        "start": 297.52,
+        "end": 305.16,
+        "text": "Patterns, questions, tricks, how to approach a problem."
+      },
+      {
+        "start": 305.16,
+        "end": 306.16,
+        "text": "Why this trick?"
+      },
+      {
+        "start": 306.16,
+        "end": 314.72,
+        "text": "You can solve any problem of patterns, how to approach, okay."
+      },
+      {
+        "start": 314.72,
+        "end": 323.92,
+        "text": "Part number one, run the outer for loop, run the outer for loop the number of times you"
+      },
+      {
+        "start": 323.92,
+        "end": 325.76000000000005,
+        "text": "are having the lines, okay."
+      },
+      {
+        "start": 325.76000000000005,
+        "end": 337.92,
+        "text": "So for example if the pattern is this."
+      },
+      {
+        "start": 337.92,
+        "end": 344.48,
+        "text": "So in every pattern like this you will see rows and columns, you will see rows and columns."
+      },
+      {
+        "start": 344.48,
+        "end": 350.0,
+        "text": "So outer loop, because you know if I talk about matrices, we already learnt about matrices."
+      },
+      {
+        "start": 350.0,
+        "end": 355.08000000000004,
+        "text": "So matrices also you have like rows and columns, outer for loop is for rows, inner for loop"
+      },
+      {
+        "start": 355.08000000000004,
+        "end": 358.84000000000003,
+        "text": "is for columns, very simple stuff, right."
+      },
+      {
+        "start": 358.84000000000003,
+        "end": 363.96000000000004,
+        "text": "If you are not aware of it make sure you check out the arrays video, the link is in the description."
+      },
+      {
+        "start": 363.96000000000004,
+        "end": 369.28000000000003,
+        "text": "Don't comment things like hey Kunal, we don't know about double for loop, Kunal we don't"
+      },
+      {
+        "start": 369.28000000000003,
+        "end": 370.28000000000003,
+        "text": "know about it."
+      },
+      {
+        "start": 370.28000000000003,
+        "end": 373.76,
+        "text": "Why are you asking such questions when I have already covered it in the playlist."
+      },
+      {
+        "start": 373.76,
+        "end": 379.32,
+        "text": "Go to the playlist, check it out, 2D arrays, I have also added timestamps, then come back"
+      },
+      {
+        "start": 379.32,
+        "end": 380.32,
+        "text": "to this video."
+      },
+      {
+        "start": 380.32,
+        "end": 384.09999999999997,
+        "text": "We have covered it in detail how to traverse 2D array, nested for loop, still I will give"
+      },
+      {
+        "start": 384.09999999999997,
+        "end": 387.0,
+        "text": "a introduction over here, a little bit of hint."
+      },
+      {
+        "start": 387.0,
+        "end": 396.52,
+        "text": "So as we know these are the rows, these are the columns, here in this entire pattern we"
+      },
+      {
+        "start": 396.52,
+        "end": 410.76,
+        "text": "have 4 rows and in first row I have 1 column, in second row I have 2 columns, in third row"
+      },
+      {
+        "start": 410.76,
+        "end": 419.08,
+        "text": "I have 3 columns and in fourth row I have 4 columns, you can see over here, very simple"
+      },
+      {
+        "start": 419.08,
+        "end": 420.08,
+        "text": "stuff."
+      },
+      {
+        "start": 420.08,
+        "end": 428.2,
+        "text": "In the first row I have 1 column, 2 columns, 3 columns and 4 columns, okay."
+      },
+      {
+        "start": 428.2,
+        "end": 434.08,
+        "text": "So this outer for loop, the number of lines is actually equal to number of rows."
+      },
+      {
+        "start": 434.08,
+        "end": 444.97999999999996,
+        "text": "So I know that number of lines is equal to number of rows, is equal to number of times outer"
+      },
+      {
+        "start": 444.98,
+        "end": 451.34000000000003,
+        "text": "loop will run."
+      },
+      {
+        "start": 451.34000000000003,
+        "end": 456.86,
+        "text": "That makes sense, number of times outer loop will run, let us try to see, let us try to"
+      },
+      {
+        "start": 456.86,
+        "end": 458.62,
+        "text": "do it till now."
+      },
+      {
+        "start": 458.62,
+        "end": 467.22,
+        "text": "So if I go back, if I go back over here and I say, let us say pattern number 1, okay,"
+      },
+      {
+        "start": 467.22,
+        "end": 476.38000000000005,
+        "text": "I say static, void, pattern 1 and let us say I just pass an integer n over here."
+      },
+      {
+        "start": 476.38000000000005,
+        "end": 480.58000000000004,
+        "text": "So let us say for n is equal to 4, let us say I wanted to do the same pattern that I just"
+      },
+      {
+        "start": 480.58000000000004,
+        "end": 485.26000000000005,
+        "text": "wrote on a whiteboard, so let us say n is equal to 4, what is the step number 1 to approach"
+      },
+      {
+        "start": 485.26000000000005,
+        "end": 486.26000000000005,
+        "text": "a problem?"
+      },
+      {
+        "start": 486.26000000000005,
+        "end": 488.26000000000005,
+        "text": "What is the step number 1 to approach a problem?"
+      },
+      {
+        "start": 488.26000000000005,
+        "end": 493.18,
+        "text": "Look at the pattern, see how many lines you have in the pattern, that many times the outer"
+      },
+      {
+        "start": 493.26,
+        "end": 503.86,
+        "text": "for loop will run, no problem, that is it, this is the number of times my lines will run,"
+      },
+      {
+        "start": 503.86,
+        "end": 508.02,
+        "text": "that is step number 1, okay, no problem, let us see step number 2, what is step number"
+      },
+      {
+        "start": 508.02,
+        "end": 512.74,
+        "text": "2 for every pattern, this is not just for this one, this is for every single pattern."
+      },
+      {
+        "start": 512.74,
+        "end": 522.86,
+        "text": "Step number 2 is, what is step number 2?"
+      },
+      {
+        "start": 522.86,
+        "end": 530.26,
+        "text": "Step number 2 basically means, how many columns are there with each row?"
+      },
+      {
+        "start": 530.26,
+        "end": 553.74,
+        "text": "So basically identify for every row number, how many columns are there or types of elements"
+      },
+      {
+        "start": 553.74,
+        "end": 560.74,
+        "text": "in the column, for example here we have star, but it might be possible that you have something"
+      },
+      {
+        "start": 560.74,
+        "end": 567.14,
+        "text": "like 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, so you have to identify how many columns are there,"
+      },
+      {
+        "start": 567.14,
+        "end": 573.46,
+        "text": "so I can say that if this is row number, if I am writing the row number over here, row"
+      },
+      {
+        "start": 573.46,
+        "end": 581.02,
+        "text": "number, this is let us say row number 1, row number 2, row number 3 and row number 4,"
+      },
+      {
+        "start": 581.02,
+        "end": 586.66,
+        "text": "in row number 1 how many columns are there, 1, in row number 2 how many columns are there,"
+      },
+      {
+        "start": 586.66,
+        "end": 591.26,
+        "text": "2, in row number 3 how many columns are there, 3 and in row number 4 how many columns are"
+      },
+      {
+        "start": 591.26,
+        "end": 597.86,
+        "text": "there, 4, so in this particular example, number of columns for every row is equal to that"
+      },
+      {
+        "start": 597.86,
+        "end": 606.02,
+        "text": "row number or not, I figured it out, point number 2, point number 2 is, for every row number"
+      },
+      {
+        "start": 606.02,
+        "end": 611.42,
+        "text": "I identify how many columns are there and what type of columns are there, so in this"
+      },
+      {
+        "start": 611.42,
+        "end": 617.9,
+        "text": "case star type of columns are there, no problem we can do it, we can do it, we can apply a"
+      },
+      {
+        "start": 617.9,
+        "end": 622.38,
+        "text": "row number 2, so we can apply this row number 2, so row number if I am just writing it from"
+      },
+      {
+        "start": 622.38,
+        "end": 628.06,
+        "text": "let us say 1 and less than equal to n, no problem that is also fine, so for i is equal to"
+      },
+      {
+        "start": 628.0600000000001,
+        "end": 639.22,
+        "text": "1 or if I just write it as row, for row is equal to 1, now for every row, run the column"
+      },
+      {
+        "start": 639.22,
+        "end": 646.0200000000001,
+        "text": "for row is equal to 1, how many columns will be there, 1, for every row r o w, how many"
+      },
+      {
+        "start": 646.0200000000001,
+        "end": 654.46,
+        "text": "columns will be there, r o w, so for column starts from 1, column is less than equal to row,"
+      },
+      {
+        "start": 654.46,
+        "end": 662.38,
+        "text": "that is it, what do I need to print, step number 3, this is like, it is included in step number"
+      },
+      {
+        "start": 662.38,
+        "end": 667.58,
+        "text": "2 only, like what do you need to print, okay, or I will just mention it as a separate step,"
+      },
+      {
+        "start": 667.58,
+        "end": 673.5,
+        "text": "okay, never mind, because in more complex patterns it will make much more sense, so step number"
+      },
+      {
+        "start": 673.5,
+        "end": 685.42,
+        "text": "3 is what do you need to print, what do you need to print, this is step number 3, that is it,"
+      },
+      {
+        "start": 685.42,
+        "end": 691.74,
+        "text": "this is all you need to solve all the pattern questions, that is it, here I just need to print"
+      },
+      {
+        "start": 691.74,
+        "end": 697.34,
+        "text": "star for every element, so what do you need to print for every element, star, no problem,"
+      },
+      {
+        "start": 697.6600000000001,
+        "end": 703.6600000000001,
+        "text": "we will print star, nothing major in that, I can say star,"
+      },
+      {
+        "start": 707.6600000000001,
+        "end": 710.86,
+        "text": "like this, I can add a space over here if you want, no problem,"
+      },
+      {
+        "start": 712.94,
+        "end": 718.62,
+        "text": "so what will happen is, it will save, row is equal to 1, okay, then it will run, okay,"
+      },
+      {
+        "start": 718.62,
+        "end": 722.62,
+        "text": "for row is equal to 1, column is equal to 1, column should be less than equal to row,"
+      },
+      {
+        "start": 722.62,
+        "end": 726.94,
+        "text": "means row is equal to 1, so column should be less than equal to 1, is one less than equal to 1,"
+      },
+      {
+        "start": 727.0200000000001,
+        "end": 734.7800000000001,
+        "text": "yes it is, print star, then column will be equal to 2, is 2 less than equal to 1, no it's not,"
+      },
+      {
+        "start": 734.7800000000001,
+        "end": 741.2600000000001,
+        "text": "come out of this loop, so when one line is printed, when one row is printed,"
+      },
+      {
+        "start": 743.2600000000001,
+        "end": 751.9000000000001,
+        "text": "we need to add a new line, one row is printed new line, second row printed new line, third row printed"
+      },
+      {
+        "start": 751.98,
+        "end": 755.74,
+        "text": "new line, same thing we were doing in 2D arrays questions that we did previously,"
+      },
+      {
+        "start": 758.06,
+        "end": 763.42,
+        "text": "whenever printing a 2D array that is what we were doing, print a new line, let's try to run this,"
+      },
+      {
+        "start": 765.42,
+        "end": 767.5799999999999,
+        "text": "pattern 1, let's say for n is equal to 4,"
+      },
+      {
+        "start": 772.86,
+        "end": 781.34,
+        "text": "three step process, very easy stuff, so simple, if you want to debug it you can,"
+      },
+      {
+        "start": 782.86,
+        "end": 791.42,
+        "text": "it's currently, row is equal to 1, column is equal to now, okay, 1, so for row number 1,"
+      },
+      {
+        "start": 791.42,
+        "end": 797.8199999999999,
+        "text": "it's going to run this interloop, interloop of column, one time only because it's running the"
+      },
+      {
+        "start": 797.8199999999999,
+        "end": 802.86,
+        "text": "loop row times, row is equal to 1 initially, so it will run it one times, column is equal to 1,"
+      },
+      {
+        "start": 802.86,
+        "end": 807.5,
+        "text": "is 1 less than equal to 1, yes it is, print star and column plus 1, column is now equal to 2,"
+      },
+      {
+        "start": 807.5,
+        "end": 811.34,
+        "text": "is 2 less than equal to 1, no it's not, that's why it came outside, when it came outside this"
+      },
+      {
+        "start": 811.34,
+        "end": 816.46,
+        "text": "for loop, it print new line, now row will be equal to 2, column again starts from 1,"
+      },
+      {
+        "start": 816.46,
+        "end": 821.4200000000001,
+        "text": "is 1 less than equal to 2, yes it is, okay, print star, now column is equal to 2, is 2 less than"
+      },
+      {
+        "start": 821.4200000000001,
+        "end": 826.46,
+        "text": "equal to 2, yes it is print star, two stars have been printed, two stars have been printed,"
+      },
+      {
+        "start": 826.46,
+        "end": 830.94,
+        "text": "now it will be like, row is column is equal to 3, is 3 less than equal to 2, no it's not,"
+      },
+      {
+        "start": 830.94,
+        "end": 835.1,
+        "text": "it will come outside of this loop and print a new line, check it is out, here it will print a new line,"
+      },
+      {
+        "start": 835.82,
+        "end": 841.9,
+        "text": "new line, now row will be equal to 3, it will be like, hey is a column 1 less than equal to 3,"
+      },
+      {
+        "start": 841.9,
+        "end": 848.38,
+        "text": "yes it is, print star, if you can see over here, it's printing star print another star, print another"
+      },
+      {
+        "start": 848.38,
+        "end": 852.7,
+        "text": "star, new line, print another star, print another star, another star, another star, another star,"
+      },
+      {
+        "start": 852.7,
+        "end": 858.46,
+        "text": "new line, now row will be equal to, 5, it's 5 less than equal to and no it's not,"
+      },
+      {
+        "start": 858.46,
+        "end": 863.26,
+        "text": "outer for loop will also end, program will end, that's it, very simple stuff,"
+      },
+      {
+        "start": 863.26,
+        "end": 868.78,
+        "text": "That's it. With these three approaches, you can solve any problem. Let's try to solve more."
+      },
+      {
+        "start": 868.78,
+        "end": 873.02,
+        "text": "Actually, this is pattern number two of the assignments. I'm going to name this as pattern number two."
+      },
+      {
+        "start": 875.42,
+        "end": 881.02,
+        "text": "Name this as pattern number two. No problem. Let's try to solve another problem."
+      },
+      {
+        "start": 881.02,
+        "end": 884.14,
+        "text": "Let's say pattern number one. This is very simple. Step number one is what?"
+      },
+      {
+        "start": 884.86,
+        "end": 890.22,
+        "text": "Identify the number of rows. So number of rows is equal to n itself. Identify the number of columns."
+      },
+      {
+        "start": 890.22,
+        "end": 894.94,
+        "text": "In every row, the number of columns are also n itself and step number three. What are we trying"
+      },
+      {
+        "start": 894.94,
+        "end": 904.78,
+        "text": "to print? We are printing star. No problem. No problem. Copy this. Paste this. Pattern number one."
+      },
+      {
+        "start": 905.6600000000001,
+        "end": 913.58,
+        "text": "For every row is running n times. Every column is also running n times. That's it. That is it."
+      },
+      {
+        "start": 913.58,
+        "end": 925.74,
+        "text": "That's it. Done. Start to solve some other question. Let's start to solve this question."
+      },
+      {
+        "start": 925.74,
+        "end": 930.7,
+        "text": "Pattern number three. Pattern number three. Very, very easy question. Why is it easy? Because we are"
+      },
+      {
+        "start": 930.7,
+        "end": 936.62,
+        "text": "following these three steps. That's why it's easy. Pause this video. Try it yourself. Like, share,"
+      },
+      {
+        "start": 936.62,
+        "end": 941.9000000000001,
+        "text": "comment right now. Then try it. It's very important because otherwise this course will not reach"
+      },
+      {
+        "start": 941.9,
+        "end": 946.14,
+        "text": "around the world. I want people to know about it. And not just this video, it's a very simple"
+      },
+      {
+        "start": 946.14,
+        "end": 951.66,
+        "text": "video. When we do dynamic programming grass, you know, recursion and space and time complexity,"
+      },
+      {
+        "start": 951.66,
+        "end": 955.66,
+        "text": "object-oriented programming, development, machine learning, DevOps and all these things for free."
+      },
+      {
+        "start": 956.38,
+        "end": 964.3,
+        "text": "Please comment, like, subscribe and share right now. Okay. Pause this video. Try it out. Okay. Hope"
+      },
+      {
+        "start": 964.3000000000001,
+        "end": 972.86,
+        "text": "you, let's see, you can come after the clap. Hopefully you tried it out. Let's try to solve it"
+      },
+      {
+        "start": 972.86,
+        "end": 980.3000000000001,
+        "text": "with this approach only. With this approach only. Pattern number three. So approach number one."
+      },
+      {
+        "start": 980.3000000000001,
+        "end": 986.1400000000001,
+        "text": "How many times the rows are there? How many rows are there? If this is n is equal to five,"
+      },
+      {
+        "start": 986.1400000000001,
+        "end": 992.22,
+        "text": "then five rows are there. So outer loop will not change. Okay. How many columns are there for every"
+      },
+      {
+        "start": 992.22,
+        "end": 999.34,
+        "text": "row? For row is equal to one, columns are five. For row is equal to two, columns are four."
+      },
+      {
+        "start": 999.34,
+        "end": 1004.5400000000001,
+        "text": "For row is equal to three, columns are three. For row is equal to four, columns are two. For row is"
+      },
+      {
+        "start": 1004.5400000000001,
+        "end": 1014.94,
+        "text": "equal to five, column is one. So can I not do something like this? For every column, how many columns?"
+      },
+      {
+        "start": 1014.94,
+        "end": 1022.86,
+        "text": "Column is actually going to start from one till number of times. So, for example,"
+      },
+      {
+        "start": 1022.86,
+        "end": 1027.42,
+        "text": "yeah, that's going to the same thing. It's going to start from like one, but how many less than"
+      },
+      {
+        "start": 1027.42,
+        "end": 1034.14,
+        "text": "equal to is it going to be? It's not going to be equal to i. It's basically going to be, let's say"
+      },
+      {
+        "start": 1034.22,
+        "end": 1044.8600000000001,
+        "text": "if here i is equal to one and I need five. Okay. So basically, this is five minus i plus one."
+      },
+      {
+        "start": 1047.0200000000002,
+        "end": 1053.3400000000001,
+        "text": "That's the thing. N minus i plus one. N minus i plus one. Let's try to run this."
+      },
+      {
+        "start": 1053.3400000000001,
+        "end": 1059.3400000000001,
+        "text": "I will explain to you how this happened. No problem. N minus row plus one. Sorry. Run."
+      },
+      {
+        "start": 1060.3,
+        "end": 1071.4199999999998,
+        "text": "Simple stuff. Why? Think about it. So, let's try to discuss it. Let me bring up my whiteboard."
+      },
+      {
+        "start": 1071.4199999999998,
+        "end": 1075.8999999999999,
+        "text": "Okay. So try to just write it down and basically one more hint I can give you is in order to"
+      },
+      {
+        "start": 1075.8999999999999,
+        "end": 1081.4199999999998,
+        "text": "solve the problem is try to write down the row numbers. For example, if I'm writing"
+      },
+      {
+        "start": 1081.42,
+        "end": 1099.74,
+        "text": "one, two, three, four, row number one, two, three, four. In row number one, I have, let's say,"
+      },
+      {
+        "start": 1101.3400000000001,
+        "end": 1108.14,
+        "text": "or n is equal to four. This is the output. In row number one, I have four columns,"
+      },
+      {
+        "start": 1108.38,
+        "end": 1118.0600000000002,
+        "text": "three columns, two column and one column. So, first of all, I need to find you need to find"
+      },
+      {
+        "start": 1118.0600000000002,
+        "end": 1124.8600000000001,
+        "text": "like a formula. So, this is another important point. Try to find the formula. I will try to write it over here."
+      },
+      {
+        "start": 1125.1000000000001,
+        "end": 1141.2600000000002,
+        "text": "Try to find the formula relating rows and columns. So, here, for example, if row number"
+      },
+      {
+        "start": 1141.2600000000002,
+        "end": 1151.0200000000002,
+        "text": "are, for row number are, it's going to be like column is equal to what? Here n is equal to four."
+      },
+      {
+        "start": 1151.66,
+        "end": 1162.1399999999999,
+        "text": "So, this is actually equal to n plus 1 minus r. So, basically n plus 1 minus r."
+      },
+      {
+        "start": 1163.82,
+        "end": 1171.18,
+        "text": "This is just from common sense, n plus 1 minus r. Because one more thing by which you can,"
+      },
+      {
+        "start": 1171.18,
+        "end": 1173.9,
+        "text": "initialize, you can see how, how did you know it was n plus 1 minus r?"
+      },
+      {
+        "start": 1174.5400000000002,
+        "end": 1181.8200000000002,
+        "text": "plus first is was n, n minus 1, n minus 2, n minus 3. So, this minus 1 minus 2 minus 3 is what?"
+      },
+      {
+        "start": 1183.3400000000001,
+        "end": 1185.5800000000002,
+        "text": "minus 1 minus 2 minus 3 is what? r."
+      },
+      {
+        "start": 1187.9,
+        "end": 1194.94,
+        "text": "Okay. So, example, if you had loop running from, let's say, because for example,"
+      },
+      {
+        "start": 1194.94,
+        "end": 1199.98,
+        "text": "in this case, we are writing loop running from row is equal to 1, row is less than equal to n."
+      },
+      {
+        "start": 1200.06,
+        "end": 1204.06,
+        "text": "You can also do row is equal to 0, row is less than n. Guys, also something you can do,"
+      },
+      {
+        "start": 1204.06,
+        "end": 1213.1,
+        "text": "example, we can do something like this, row number 0, 1, 2, 3. Now, the formula will change to n minus r."
+      },
+      {
+        "start": 1219.1,
+        "end": 1225.26,
+        "text": "Here, it was n knows 3, 2, 1. So, n minus 0, n minus 1, n minus 2, n minus 3."
+      },
+      {
+        "start": 1226.14,
+        "end": 1234.62,
+        "text": "What is this minus 1 minus 2 minus 3? Minus 1 is equal to what? r minus 0, r minus 2, r minus 3,"
+      },
+      {
+        "start": 1234.62,
+        "end": 1241.18,
+        "text": "3 is also r. All right, that makes sense? Cool. Let's move on to the next question."
+      },
+      {
+        "start": 1241.18,
+        "end": 1245.18,
+        "text": "Now, let's look into the next question, which is this one. So, here, it says that, okay,"
+      },
+      {
+        "start": 1246.62,
+        "end": 1251.42,
+        "text": "what is our first step? First step says, how many number of rows you have? No problem,"
+      },
+      {
+        "start": 1251.5,
+        "end": 1262.6200000000001,
+        "text": "co-paste, pattern, I think this is fourth? Yeah. So, it has, let's say, if this is for n is equal"
+      },
+      {
+        "start": 1262.6200000000001,
+        "end": 1267.42,
+        "text": "to 5, then 5 rows. The outer loop will run n times, outer loop is running n times,"
+      },
+      {
+        "start": 1267.42,
+        "end": 1272.22,
+        "text": "okay. Column is actually running for every row, how many columns do we have?"
+      },
+      {
+        "start": 1274.0600000000002,
+        "end": 1278.8600000000001,
+        "text": "The number of columns for this row number 1, that we have one column, row number 2, we have two"
+      },
+      {
+        "start": 1278.94,
+        "end": 1283.0200000000002,
+        "text": "column, row number 3, we have three columns. So, relationship between row and column is equal to"
+      },
+      {
+        "start": 1283.0200000000002,
+        "end": 1289.3400000000001,
+        "text": "what? r is equal to c. This should actually be equal to less than equal to row. How many number"
+      },
+      {
+        "start": 1289.3400000000001,
+        "end": 1293.7400000000002,
+        "text": "of rows you have? That many number of, what is the row number that should be equal to the number"
+      },
+      {
+        "start": 1293.7400000000002,
+        "end": 1299.9,
+        "text": "of columns in that row? This row number 4, it has four columns. But one more difference is that"
+      },
+      {
+        "start": 1299.9,
+        "end": 1305.1000000000001,
+        "text": "we are not printing star right now. What are we printing? You tell me? We are actually printing the"
+      },
+      {
+        "start": 1305.1000000000001,
+        "end": 1313.8200000000002,
+        "text": "column number, column number 1, column number 2, column number 2, column number 3, column number"
+      },
+      {
+        "start": 1313.8200000000002,
+        "end": 1318.5400000000002,
+        "text": "1, column number 2, column number 3, column number 4. So, we are actually printing the column number"
+      },
+      {
+        "start": 1318.5400000000002,
+        "end": 1331.8200000000002,
+        "text": "itself. Let's try to run this, pattern 4. Very simple stuff. Same thing. You can add a space if"
+      },
+      {
+        "start": 1331.82,
+        "end": 1348.3,
+        "text": "you want to make it look more neat. Very simple. Pattern number 5, this is a little bit different,"
+      },
+      {
+        "start": 1348.3,
+        "end": 1359.1,
+        "text": "but it is very simple. Again, step number 1, don't be like, what do you call it? Don't be afraid"
+      },
+      {
+        "start": 1359.1000000000001,
+        "end": 1368.38,
+        "text": "of this thing. Follow the steps. Step number 1, how many number of rows do we have? How many times"
+      },
+      {
+        "start": 1368.38,
+        "end": 1372.94,
+        "text": "the rows in the outer fall loop will run? Outer fall loop will run the number of rows time. For"
+      },
+      {
+        "start": 1372.94,
+        "end": 1381.5000000000002,
+        "text": "example, this was for n is equal to 5. Then how many total number of rows do we have? 2n minus 1?"
+      },
+      {
+        "start": 1382.46,
+        "end": 1393.5,
+        "text": "2n minus 1, because here we have 9 rows. That's fine. Pattern number 5, no problem. Static, void, pattern 5,"
+      },
+      {
+        "start": 1393.5,
+        "end": 1399.58,
+        "text": "in 10. Outer loop will run, how many times? Step number 1, figure out how many times the outer loop"
+      },
+      {
+        "start": 1399.58,
+        "end": 1410.22,
+        "text": "will run? So, it will run n minus 1 times. 2n minus 1 times. Less than 2 into n, that's it. That is it."
+      },
+      {
+        "start": 1411.5,
+        "end": 1419.1,
+        "text": "Now, you need to figure out how many columns do we have? Let's say we have C number of columns"
+      },
+      {
+        "start": 1419.1,
+        "end": 1423.18,
+        "text": "at every row. This is the next step, right? Figure out how many columns you have at each row?"
+      },
+      {
+        "start": 1424.86,
+        "end": 1428.94,
+        "text": "Initially, let's say it's whatever, okay? It does not matter. I'm just putting some dummy value"
+      },
+      {
+        "start": 1428.94,
+        "end": 1435.42,
+        "text": "over here, okay? So, here I'm just going to say, okay, let's say this is the number of columns we"
+      },
+      {
+        "start": 1435.42,
+        "end": 1442.22,
+        "text": "have. Then for i is equal to, then print that many amount of stars, okay? No problem."
+      },
+      {
+        "start": 1447.74,
+        "end": 1456.3000000000002,
+        "text": "Print that many amount of stars, no problem. No problem. Then print a new line over here, no problem."
+      },
+      {
+        "start": 1459.26,
+        "end": 1463.74,
+        "text": "I'm going to rename this to row. That's it. Only thing remaining now is actually figuring out how"
+      },
+      {
+        "start": 1463.74,
+        "end": 1471.1,
+        "text": "many columns do we have at every step? How many columns we have at every step? You can see we have"
+      },
+      {
+        "start": 1471.1,
+        "end": 1477.34,
+        "text": "already done a problem like this question number 2. The problem is that this is a different part"
+      },
+      {
+        "start": 1478.3,
+        "end": 1483.74,
+        "text": "and the number of columns is changing accordingly. So, you can see that first the number of columns"
+      },
+      {
+        "start": 1483.74,
+        "end": 1494.3,
+        "text": "are increasing till n is equal to 5. Then after, for example, till i till row is equal to n,"
+      },
+      {
+        "start": 1494.86,
+        "end": 1501.42,
+        "text": "you have to add normal columns. row is equal to 1, one column, row is equal to 2 column, row is"
+      },
+      {
+        "start": 1501.42,
+        "end": 1510.94,
+        "text": "equal to 3, 3 column, no problem. So, I can say that I can say if i is actually less than equal"
+      },
+      {
+        "start": 1510.94,
+        "end": 1517.5800000000002,
+        "text": "to n, sorry, row is actually less than, or one second, let me just try to think about it."
+      },
+      {
+        "start": 1518.8600000000001,
+        "end": 1525.98,
+        "text": "So, here I'm actually saying that it starts decreasing, it starts decreasing after the value of n."
+      },
+      {
+        "start": 1527.42,
+        "end": 1531.8200000000002,
+        "text": "So, the value of row starts decreasing after the value of 10. Let's try to,"
+      },
+      {
+        "start": 1532.78,
+        "end": 1538.22,
+        "text": "let's try to write it on a white board and bring the formula. Everything we have done is same."
+      },
+      {
+        "start": 1538.22,
+        "end": 1542.46,
+        "text": "Only thing remaining now is the formula that we talked about, relationship between c and r."
+      },
+      {
+        "start": 1543.02,
+        "end": 1546.94,
+        "text": "That is something we need. Here, right now, it contains dummy value. We actually need a formula."
+      },
+      {
+        "start": 1547.74,
+        "end": 1555.82,
+        "text": "Let's see how we can get the formula. I can also rename this if you want. Total, I can rename this"
+      },
+      {
+        "start": 1555.82,
+        "end": 1566.3,
+        "text": "to something simpler. Total columns in row. Okay, we need a formula for that. Okay, let's see how"
+      },
+      {
+        "start": 1566.3,
+        "end": 1572.3799999999999,
+        "text": "we can get it. So, the question was something like this. It says the pattern is like, what is the pattern?"
+      },
+      {
+        "start": 1573.18,
+        "end": 1587.02,
+        "text": "Let's say for n is equal to 5, pattern is something like this. 1, 2, 3, 4, 5. And after this,"
+      },
+      {
+        "start": 1587.02,
+        "end": 1595.58,
+        "text": "it will start decreasing. Okay, let's write the row numbers over here. So, let's say,"
+      },
+      {
+        "start": 1595.58,
+        "end": 1606.3,
+        "text": "this is row number 0, 1, 2, 3, 4, 5, 6, 7, and 8. Outer loop is running and minus 1 times,"
+      },
+      {
+        "start": 1606.3,
+        "end": 1612.3799999999999,
+        "text": "9 times. That's correct. That's how we're doing 0 till, you know, less than 2 and that's fine."
+      },
+      {
+        "start": 1613.1799999999998,
+        "end": 1619.02,
+        "text": "So, here number of columns are equal to what? Columns here is equal to what? Column here is equal to 1,"
+      },
+      {
+        "start": 1619.98,
+        "end": 1632.78,
+        "text": "2, 3, 4, 5, 4, 3, 2, 1. These are the columns. These are the row number. We need a relationship"
+      },
+      {
+        "start": 1632.78,
+        "end": 1640.22,
+        "text": "between this. We need a relationship between this. No problem. So, I can say column at every row"
+      },
+      {
+        "start": 1641.1000000000001,
+        "end": 1650.14,
+        "text": "is going to be equal to what? We need a relationship between this. So, we know that if"
+      },
+      {
+        "start": 1654.38,
+        "end": 1660.78,
+        "text": "the row number is actually greater than n."
+      },
+      {
+        "start": 1660.86,
+        "end": 1668.7,
+        "text": "In that case, it will be something different. Otherwise,"
+      },
+      {
+        "start": 1672.3799999999999,
+        "end": 1683.1,
+        "text": "the column number is just going to be equal to row only. But when it exceeds, when it exceeds this,"
+      },
+      {
+        "start": 1684.0600000000002,
+        "end": 1693.2600000000002,
+        "text": "in that case, what will happen? So, for example, if I take this one, here the row number is"
+      },
+      {
+        "start": 1694.46,
+        "end": 1699.7400000000002,
+        "text": "5, for example, and let's say I take this one, here the row number is 6, for example."
+      },
+      {
+        "start": 1701.8200000000002,
+        "end": 1709.2600000000002,
+        "text": "So, I need column number 3, here row number is 7, I need column number 2. So, I need total columns"
+      },
+      {
+        "start": 1709.26,
+        "end": 1716.7,
+        "text": "here too. So, it's actually subtracting from my total row number. It's going to be equal to"
+      },
+      {
+        "start": 1717.26,
+        "end": 1722.3,
+        "text": "columns are equal to what? How many columns do we have over here? Try to figure out brainstorm,"
+      },
+      {
+        "start": 1722.3,
+        "end": 1726.86,
+        "text": "think about it, pause the video. Column is equal to total row number that you have"
+      },
+      {
+        "start": 1727.66,
+        "end": 1746.3000000000002,
+        "text": "or in one second. Total row number that we have, no, no, no. How many do we need to delete?"
+      },
+      {
+        "start": 1746.3000000000002,
+        "end": 1753.2600000000002,
+        "text": "We can see that first. So, how many do we need to delete from here? If let's say n was equal to"
+      },
+      {
+        "start": 1754.06,
+        "end": 1760.46,
+        "text": "5, and I'm talking about this thing. So, it should be containing like, let's say some 7 or"
+      },
+      {
+        "start": 1760.46,
+        "end": 1768.06,
+        "text": "something. So, sorry, total it should be containing at maximum n only. It can only contain like"
+      },
+      {
+        "start": 1768.06,
+        "end": 1776.86,
+        "text": "at maximum 5 only. We have to remove these 3. So, this 3, how do we get this 3? How do we get"
+      },
+      {
+        "start": 1776.8600000000001,
+        "end": 1781.7400000000002,
+        "text": "this 3? This 3 can actually be equal to equal to what?"
+      },
+      {
+        "start": 1782.38,
+        "end": 1804.22,
+        "text": "row minus n. This can be equal to row minus n. Okay, row minus n minus 1, something like that."
+      },
+      {
+        "start": 1804.8600000000001,
+        "end": 1815.74,
+        "text": "All right. So, in this case, let's say we are ignoring 3. So, I can say this is like"
+      },
+      {
+        "start": 1819.18,
+        "end": 1822.14,
+        "text": "these are the ones that I need to ignore. So, it's going to be"
+      },
+      {
+        "start": 1822.14,
+        "end": 1845.5,
+        "text": "row minus n, row minus n minus 1, no problem, row minus n minus 1. So, 5 minus, sorry, row minus"
+      },
+      {
+        "start": 1845.5,
+        "end": 1854.14,
+        "text": "n plus 1, no minus n plus 1. So, 5, sorry, 7 minus 5, which is 2 plus 1, 3. This is what I need to"
+      },
+      {
+        "start": 1854.14,
+        "end": 1865.5,
+        "text": "remove. This is what I need to remove. From what do I need to remove this? From what do I need to"
+      },
+      {
+        "start": 1865.5,
+        "end": 1880.7,
+        "text": "remove this? My entire n, my entire n. So, this becomes what? 2 n minus, row minus 1. Let's try to"
+      },
+      {
+        "start": 1880.7,
+        "end": 1886.62,
+        "text": "write this down. Let's try to code this thing. Let's try to put it in code."
+      },
+      {
+        "start": 1887.5800000000002,
+        "end": 1903.1000000000001,
+        "text": "So, here actually, this is equal to columns is equal to what? If I can say if my row is actually"
+      },
+      {
+        "start": 1903.1000000000001,
+        "end": 1912.3000000000002,
+        "text": "greater than n, n. In that case, it's taking what? Column is equal to n minus, sorry, 2 n,"
+      },
+      {
+        "start": 1912.3,
+        "end": 1925.34,
+        "text": "2 into n minus row minus 1. Otherwise, it's equal to only try to print this."
+      },
+      {
+        "start": 1932.78,
+        "end": 1939.58,
+        "text": "Very simple stuff, but here we are actually once again, it should not be minus 1, I think."
+      },
+      {
+        "start": 1939.58,
+        "end": 1948.3799999999999,
+        "text": "There was total, okay, okay, okay. So, this was the total number of columns, but we were doing"
+      },
+      {
+        "start": 1948.3799999999999,
+        "end": 1955.4199999999998,
+        "text": "less than over here. So, either you can do less than equal to or I can remove minus 1 from here,"
+      },
+      {
+        "start": 1955.4199999999998,
+        "end": 1959.4199999999998,
+        "text": "because the columns one is also running from 0, right. So, I can remove minus 1 from here."
+      },
+      {
+        "start": 1960.14,
+        "end": 1970.78,
+        "text": "They should work. Ta-da. Very simple. In try it for n is equal to 5, if you want."
+      },
+      {
+        "start": 1975.74,
+        "end": 1983.02,
+        "text": "Works well. Pretty cool stuff, right. So, yeah, as you can see, very simple. Only thing is,"
+      },
+      {
+        "start": 1983.58,
+        "end": 1988.7,
+        "text": "there's a only formula we are following, the steps we are following, okay. Find the number of rows,"
+      },
+      {
+        "start": 1989.34,
+        "end": 1993.5,
+        "text": "find the relationship between row and column in each column, print that many amount of time,"
+      },
+      {
+        "start": 1993.5,
+        "end": 1999.26,
+        "text": "and print what you want to print. Let's look into another question. Let's say one more thing"
+      },
+      {
+        "start": 1999.26,
+        "end": 2004.3799999999999,
+        "text": "that can happen in questions is they will ask for some spaces. So, we'll look into these spaces"
+      },
+      {
+        "start": 2004.3799999999999,
+        "end": 2009.34,
+        "text": "thing as well, but let's try to pick up a difficult question, not difficult, but like more advanced."
+      },
+      {
+        "start": 2009.3400000000001,
+        "end": 2013.8200000000002,
+        "text": "So, this is something you can do, triangle, something you can do, something you can do already."
+      },
+      {
+        "start": 2013.8200000000002,
+        "end": 2019.7400000000002,
+        "text": "This is something you can do already is also fine. Let's try to solve a question that covers"
+      },
+      {
+        "start": 2019.7400000000002,
+        "end": 2025.2600000000002,
+        "text": "all of these things, okay. Let's try to solve a question that covers all of these things."
+      },
+      {
+        "start": 2027.7400000000002,
+        "end": 2034.5400000000002,
+        "text": "Let's try to do this one, because here spaces are also covered and everything is covered,"
+      },
+      {
+        "start": 2035.5,
+        "end": 2040.06,
+        "text": "okay. Let's try to do this one. So, how many times will the outer loop will be running?"
+      },
+      {
+        "start": 2040.06,
+        "end": 2045.98,
+        "text": "If n is equal to 5, outer loop is running 2 n times, I'm just going to copy this."
+      },
+      {
+        "start": 2051.18,
+        "end": 2057.82,
+        "text": "This is pattern number 28, 2 n times the loop is running. What is the number of columns or number"
+      },
+      {
+        "start": 2057.82,
+        "end": 2068.78,
+        "text": "of stars in every particular one? Same, same as previous, because yeah exactly the same"
+      },
+      {
+        "start": 2068.78,
+        "end": 2075.1000000000004,
+        "text": "as previous. That's correct. Pattern number 5, 1, 2, 3, 4 and 4, 3, 2, 1. That's also correct."
+      },
+      {
+        "start": 2075.1000000000004,
+        "end": 2080.86,
+        "text": "This is also fine. Are we printing star? Yes, we are printing star only, but only thing remaining"
+      },
+      {
+        "start": 2081.6600000000003,
+        "end": 2090.06,
+        "text": "before every row, you have to print some spaces also. So, let's say you have to print some spaces,"
+      },
+      {
+        "start": 2091.7400000000002,
+        "end": 2102.2200000000003,
+        "text": "let's say int spaces, number of spaces, okay. Number of spaces is equal to something. Print that"
+      },
+      {
+        "start": 2102.2200000000003,
+        "end": 2114.86,
+        "text": "many amount of spaces, spaces, print that many amount of spaces, that's it. But how do we figure out"
+      },
+      {
+        "start": 2114.86,
+        "end": 2120.7000000000003,
+        "text": "the number of spaces? What are the number of spaces over here? So, here if n is equal to let's say,"
+      },
+      {
+        "start": 2120.7000000000003,
+        "end": 2130.38,
+        "text": "you know, what are the number of spaces here? 1, 2, 3 and 4. So, 4 spaces, 3 spaces, 2 spaces,"
+      },
+      {
+        "start": 2130.38,
+        "end": 2140.62,
+        "text": "1 space, 0 space, 4, 3, 2, 1. So, here column is 1, spaces is 4, column is 2, spaces is 3,"
+      },
+      {
+        "start": 2140.62,
+        "end": 2150.2200000000003,
+        "text": "column is 3, spaces is 2. So, spaces is actually equal to total number of n minus columns"
+      },
+      {
+        "start": 2151.42,
+        "end": 2158.62,
+        "text": "because here total number of columns are 4 and number of spaces are 0. So, spaces can be equal to"
+      },
+      {
+        "start": 2158.62,
+        "end": 2166.7799999999997,
+        "text": "n minus c, right. Total number minus column. So, here example, columns are 5, n is 5, number of"
+      },
+      {
+        "start": 2166.7799999999997,
+        "end": 2171.58,
+        "text": "spaces is equal to what? 5 minus 5, 0, that is correct. Here columns are 4, number of spaces is"
+      },
+      {
+        "start": 2171.58,
+        "end": 2177.02,
+        "text": "equal to what? n minus 4, which is 5 minus 4, 1, that is correct. 5 minus 3, 2, 2 spaces,"
+      },
+      {
+        "start": 2177.02,
+        "end": 2184.22,
+        "text": "correct. 5 minus 2, 3, 3 spaces, correct. 5 minus 1, 4 spaces, correct. That is also correct"
+      },
+      {
+        "start": 2184.2200000000003,
+        "end": 2189.34,
+        "text": "over here because we have already figured out the number of columns in every row. We don't have"
+      },
+      {
+        "start": 2189.34,
+        "end": 2195.9800000000005,
+        "text": "to worry about this case. Here it will be the similar n minus 4, 1, 1 space, n minus 3,"
+      },
+      {
+        "start": 2196.78,
+        "end": 2203.6600000000003,
+        "text": "2, 2 spaces, okay, no problem. Spaces is actually equal to what? n minus total columns in that row,"
+      },
+      {
+        "start": 2204.46,
+        "end": 2211.82,
+        "text": "run this. I actually did not run it. No, I did not call the function. Pattern number 28,"
+      },
+      {
+        "start": 2212.78,
+        "end": 2223.7400000000002,
+        "text": "run it. Looks good. Diamond, now you can make above ones as well. You can make this one. You can make"
+      },
+      {
+        "start": 2223.7400000000002,
+        "end": 2229.34,
+        "text": "these one, this one, this one. You can make this rhombus space one, whatever. You can make this one,"
+      },
+      {
+        "start": 2229.34,
+        "end": 2233.42,
+        "text": "this one, this one, if you want, this one, if you want, I can try, you know, help you out in this"
+      },
+      {
+        "start": 2233.42,
+        "end": 2237.82,
+        "text": "one. No problem. This is you can make, you can make this, you can make this, you can make this,"
+      },
+      {
+        "start": 2237.82,
+        "end": 2241.26,
+        "text": "this is you can make, you can make this one, you can make this one, this one also, you can make."
+      },
+      {
+        "start": 2242.06,
+        "end": 2245.6600000000003,
+        "text": "So many patterns you can make on your own. It does not really make sense for me to, you know,"
+      },
+      {
+        "start": 2245.6600000000003,
+        "end": 2249.7400000000002,
+        "text": "do it again and again, okay. Let's try to see some other pattern if you want."
+      },
+      {
+        "start": 2256.1400000000003,
+        "end": 2260.86,
+        "text": "Some different pattern, let's say this one, this is a different pattern. So let's say we do this"
+      },
+      {
+        "start": 2260.86,
+        "end": 2266.54,
+        "text": "one. Outer loop is, whenever it's given numbers, try not to use zero index because then you can"
+      },
+      {
+        "start": 2266.54,
+        "end": 2272.94,
+        "text": "directly use the numbers, okay. So I'll try to solve this one also, static, void, this is pattern"
+      },
+      {
+        "start": 2272.94,
+        "end": 2282.38,
+        "text": "number 30, okay. Pattern 30, in 10, no problem. Step number one, how many times the entire loop is"
+      },
+      {
+        "start": 2282.38,
+        "end": 2292.06,
+        "text": "running? If n is equal to 5, it's running 5 times. So, row starts from 1, less than equal to n,"
+      },
+      {
+        "start": 2292.06,
+        "end": 2297.2599999999998,
+        "text": "no problem. Where's the next step? Next step is equal to how many times the"
+      },
+      {
+        "start": 2299.1,
+        "end": 2306.06,
+        "text": "the loop is running columns. So here you can see column is first running from i till 1,"
+      },
+      {
+        "start": 2306.06,
+        "end": 2312.62,
+        "text": "and then it's running from 2 till i. So basically if I'm saying row, this is row is equal to 4."
+      },
+      {
+        "start": 2312.62,
+        "end": 2319.66,
+        "text": "So it's running from 4 till 1, then 2 till row, from row number till 1, then from"
+      },
+      {
+        "start": 2319.66,
+        "end": 2332.3799999999997,
+        "text": "2 till row number, no problem, from row number till 1, column is equal to from row number till 1,"
+      },
+      {
+        "start": 2334.94,
+        "end": 2340.7,
+        "text": "column minus minus. So like 4, 3, 2, 1, 3, 2, 1 or whatever, it's going to print the"
+      },
+      {
+        "start": 2341.66,
+        "end": 2347.02,
+        "text": "column number, and after that it's running from 2 till"
+      },
+      {
+        "start": 2350.14,
+        "end": 2355.8199999999997,
+        "text": "less than equal to row number, 2 till less than equal to 4,"
+      },
+      {
+        "start": 2356.7,
+        "end": 2364.8599999999997,
+        "text": "less than equal to 5, okay. And here column plus 1, that's it, only spaces are remaining,"
+      },
+      {
+        "start": 2364.8599999999997,
+        "end": 2370.22,
+        "text": "how many number of spaces will we have over here? This is as similar as the previous one that we did,"
+      },
+      {
+        "start": 2370.22,
+        "end": 2377.1,
+        "text": "this one, spaces in this case were equal to total n minus row, same logic that we used over here,"
+      },
+      {
+        "start": 2377.8199999999997,
+        "end": 2384.7,
+        "text": "okay. So here we have column is equal to 1, so the spaces are n minus 1, which is 4 spaces,"
+      },
+      {
+        "start": 2384.7,
+        "end": 2390.86,
+        "text": "column is equal to, you know, sorry, row number is equal to 2, so row number is equal to 1, total"
+      },
+      {
+        "start": 2390.86,
+        "end": 2396.7799999999997,
+        "text": "spaces are n minus 1, row number is equal to 2, total spaces are n minus 2, so I can say,"
+      },
+      {
+        "start": 2396.7799999999997,
+        "end": 2403.74,
+        "text": "hint, or I can just run spaces loop directly also, or space is equal to 0, space is less than,"
+      },
+      {
+        "start": 2404.6200000000003,
+        "end": 2412.2200000000003,
+        "text": "you know, n minus row, so I'll just print a space for this, I can say it's print a space for this"
+      },
+      {
+        "start": 2412.2200000000003,
+        "end": 2420.5400000000004,
+        "text": "and run it, how difficult was it, very simple. I did not add a new line, no problem,"
+      },
+      {
+        "start": 2421.1800000000003,
+        "end": 2425.5000000000005,
+        "text": "need to add a new line whenever all the loops are run, add a new line,"
+      },
+      {
+        "start": 2426.46,
+        "end": 2434.62,
+        "text": "let's try to see if we are able to make it like this, very nice, let's add a space also,"
+      },
+      {
+        "start": 2434.62,
+        "end": 2448.86,
+        "text": "so it looks prettier, and I can add an extra space over here because I'm adding spaces over here,"
+      },
+      {
+        "start": 2448.86,
+        "end": 2454.3,
+        "text": "so I need to add one space over above as well, very nice, looks much prettier, very cool,"
+      },
+      {
+        "start": 2456.38,
+        "end": 2461.34,
+        "text": "similar question you will find over here in 17, I think you can do this like on your own,"
+      },
+      {
+        "start": 2462.62,
+        "end": 2468.86,
+        "text": "yeah, so I'm just going to say copy paste, because everything is same, question number 17,"
+      },
+      {
+        "start": 2472.38,
+        "end": 2479.66,
+        "text": "so basically the idea is now it's actually running over here, it's basically going to run till,"
+      },
+      {
+        "start": 2479.8199999999997,
+        "end": 2488.8599999999997,
+        "text": "so in 17 it's running from the number of columns, the number of columns C, the number for that"
+      },
+      {
+        "start": 2488.8599999999997,
+        "end": 2495.8999999999996,
+        "text": "column, for that column, for example 1, 2, 3, 4, 3, 2, 1, that is what you want to do, if I say"
+      },
+      {
+        "start": 2497.66,
+        "end": 2503.42,
+        "text": "nc is equal to something, so it's going to start from that column number and it's going to go"
+      },
+      {
+        "start": 2503.42,
+        "end": 2507.3399999999997,
+        "text": "till that column number only, that's the only change, now we have to figure out how do we figure"
+      },
+      {
+        "start": 2507.42,
+        "end": 2511.98,
+        "text": "out this C number, okay, since we are following our rules, then this entire like outer loop will run"
+      },
+      {
+        "start": 2511.98,
+        "end": 2516.54,
+        "text": "how many times, because we did copy paste, but we have to fix a few things over here, outer"
+      },
+      {
+        "start": 2516.54,
+        "end": 2523.1800000000003,
+        "text": "loop will run 2 n times, so 2 n minus 1 times, that's why we have it over here, like you know,"
+      },
+      {
+        "start": 2523.1800000000003,
+        "end": 2532.06,
+        "text": "yeah, the 2 n over here, so it's going to run 2 n minus 1 times, that's why we have it from 1,"
+      },
+      {
+        "start": 2532.94,
+        "end": 2538.7,
+        "text": "so it's going to be like 1, 2, 3, 4, 5, 6, 7, which is equal to, yeah, that's correct,"
+      },
+      {
+        "start": 2538.7,
+        "end": 2544.2999999999997,
+        "text": "good, and it might have like, you know, one space, two space above it or whatever, you can fix that,"
+      },
+      {
+        "start": 2544.2999999999997,
+        "end": 2550.94,
+        "text": "if such things come into any pattern question or whatever, C is actually equal to what,"
+      },
+      {
+        "start": 2550.94,
+        "end": 2555.5,
+        "text": "number of like number the column, not actually the number of columns, but this particular one,"
+      },
+      {
+        "start": 2555.5,
+        "end": 2563.42,
+        "text": "1, 2, 3, 4, 3, 2, 1, so this is similar to what we did previously, this one,"
+      },
+      {
+        "start": 2566.62,
+        "end": 2571.5,
+        "text": "this one, I explained this already, so this is actually in C is equal to,"
+      },
+      {
+        "start": 2574.06,
+        "end": 2582.3,
+        "text": "like this, and this is also going to be equal to, space is equal to n minus C, n minus column,"
+      },
+      {
+        "start": 2582.7000000000003,
+        "end": 2591.02,
+        "text": "right, so very simple stuff, right, I think that looks good, let's try to run this pattern number"
+      },
+      {
+        "start": 2591.5800000000004,
+        "end": 2605.26,
+        "text": "17, that are very simple, like, share, subscribe, comment right now, pause the video and do it,"
+      },
+      {
+        "start": 2606.7000000000003,
+        "end": 2611.34,
+        "text": "all right, please, cool, let's look at one more question, interest, now you can solve"
+      },
+      {
+        "start": 2611.5,
+        "end": 2617.58,
+        "text": "your question, okay, don't worry, it's very simple, it's also very simple, this is an interesting"
+      },
+      {
+        "start": 2617.58,
+        "end": 2621.5,
+        "text": "question, so let's do it, pause this video, try to do it because it's sort of like a different"
+      },
+      {
+        "start": 2621.5,
+        "end": 2625.9,
+        "text": "question, it's very fun also, so try to solve it and then come back to this question,"
+      },
+      {
+        "start": 2625.9,
+        "end": 2630.3,
+        "text": "and then I will show you the actual answer, which was very, very easy, you will be like, oh,"
+      },
+      {
+        "start": 2630.3,
+        "end": 2635.1800000000003,
+        "text": "we never thought about this this way, sometimes you have to actually look for patterns in patterns,"
+      },
+      {
+        "start": 2635.98,
+        "end": 2640.6200000000003,
+        "text": "okay, let's do it, now before moving forward, I also want to share like, sometimes, you know,"
+      },
+      {
+        "start": 2641.9,
+        "end": 2648.7000000000003,
+        "text": "one or two extra lines or spaces, if that is coming in between your more readable code,"
+      },
+      {
+        "start": 2649.42,
+        "end": 2653.34,
+        "text": "and let's say, you know, obviously, they're not going to ask this in the interview,"
+      },
+      {
+        "start": 2653.34,
+        "end": 2657.98,
+        "text": "so in that case that is why I'm making exceptions over here, so example in pattern number 5,"
+      },
+      {
+        "start": 2658.7000000000003,
+        "end": 2665.1000000000004,
+        "text": "take pattern number 5 here, the number of lines are, let's say 2 and minus 1, but that's"
+      },
+      {
+        "start": 2665.18,
+        "end": 2672.06,
+        "text": "as you can see, the loop is actually running 2 n times, okay, so even though I can do it something like"
+      },
+      {
+        "start": 2672.06,
+        "end": 2677.2599999999998,
+        "text": "this, okay, and then I can start by, you know, changing something in this, but that would look very"
+      },
+      {
+        "start": 2677.2599999999998,
+        "end": 2683.66,
+        "text": "messy, so if there's like 1, 2 extra line over above, and that's totally fine, okay, that's totally"
+      },
+      {
+        "start": 2683.66,
+        "end": 2690.46,
+        "text": "cool, no problem in that, as long as you're having a good readable code, in these pattern questions,"
+      },
+      {
+        "start": 2690.54,
+        "end": 2694.94,
+        "text": "specifically, if you specifically say that, hey, no extra lines are allowed or whatever,"
+      },
+      {
+        "start": 2694.94,
+        "end": 2704.46,
+        "text": "then you can do it via your one, okay, cool, so let's do this question, for example, we have,"
+      },
+      {
+        "start": 2705.5,
+        "end": 2710.3,
+        "text": "in this question, we have, if we follow our approach only, so we can say something like,"
+      },
+      {
+        "start": 2712.3,
+        "end": 2717.02,
+        "text": "you know, total number of lines are, if here n is 4, then total number of lines are,"
+      },
+      {
+        "start": 2717.98,
+        "end": 2725.9,
+        "text": "2 and minus 1, I can say, static, void, pattern 31, intent,"
+      },
+      {
+        "start": 2731.82,
+        "end": 2738.7,
+        "text": "2 n minus 1, so we have to do this like the proper way, no extra lines or whatever,"
+      },
+      {
+        "start": 2738.7,
+        "end": 2742.94,
+        "text": "how many columns do we have, all number of columns is also 2 n minus 1, okay, no problem,"
+      },
+      {
+        "start": 2743.9,
+        "end": 2751.98,
+        "text": "or number of columns, okay, that's how many times we need our look to run,"
+      },
+      {
+        "start": 2753.26,
+        "end": 2757.58,
+        "text": "now at every particular index, what value do we need that you need to figure out,"
+      },
+      {
+        "start": 2760.38,
+        "end": 2764.78,
+        "text": "int, at every index is equal to let's say something,"
+      },
+      {
+        "start": 2766.94,
+        "end": 2771.7400000000002,
+        "text": "you just need to print that, what value do we need at every index, then you just need to put"
+      },
+      {
+        "start": 2772.7000000000003,
+        "end": 2776.7000000000003,
+        "text": "down, so what is the formula going to be, for row and column, that is what you need to figure"
+      },
+      {
+        "start": 2776.7000000000003,
+        "end": 2780.7000000000003,
+        "text": "out, can you see the pattern over here, everything follows the same approach,"
+      },
+      {
+        "start": 2780.7000000000003,
+        "end": 2786.1400000000003,
+        "text": "only thing you need to put your brain into is this line, what is the relationship between row"
+      },
+      {
+        "start": 2786.1400000000003,
+        "end": 2791.34,
+        "text": "column and n, that's what you need to put over here, rest everything is, what we have discussed,"
+      },
+      {
+        "start": 2791.34,
+        "end": 2795.42,
+        "text": "pause this video, think about it, then we'll come back, so in this example, let's try to think"
+      },
+      {
+        "start": 2795.42,
+        "end": 2799.42,
+        "text": "it on a different way, so for example, okay, this is so fine, so far so good, okay, true,"
+      },
+      {
+        "start": 2800.3,
+        "end": 2804.2200000000003,
+        "text": "let's say here we are having this many amount of rows, this many amount of rows, that's okay,"
+      },
+      {
+        "start": 2804.2200000000003,
+        "end": 2810.3,
+        "text": "at every index is what we need to figure out, so let's look it into a different perspective,"
+      },
+      {
+        "start": 2810.3,
+        "end": 2817.9,
+        "text": "okay, let's try this out, look at it at this perspective, okay, imagine like in order to make"
+      },
+      {
+        "start": 2817.9,
+        "end": 2823.9,
+        "text": "something simpler, here we said that for this is for n is equal to 4, right, this is for n is equal"
+      },
+      {
+        "start": 2823.9,
+        "end": 2831.34,
+        "text": "to 4, for n is equal to 4, it's actually running indices of rows and columns from 0 to 8"
+      },
+      {
+        "start": 2832.46,
+        "end": 2837.98,
+        "text": "till 2 of n, it's running its indices, so I can make, let's say in order to make things simpler,"
+      },
+      {
+        "start": 2837.98,
+        "end": 2845.1,
+        "text": "I can say n is equal to 2 into n, just to make things simpler, okay, so if it's 4 then,"
+      },
+      {
+        "start": 2845.1,
+        "end": 2851.34,
+        "text": "you know, like this, from 0 till 2 n, it will be running, so let's try to do that,"
+      },
+      {
+        "start": 2852.1400000000003,
+        "end": 2858.1400000000003,
+        "text": "just to make things simpler, so here I'm just going to say n is equal to 2 into n and it's"
+      },
+      {
+        "start": 2858.1400000000003,
+        "end": 2864.3,
+        "text": "just going to run till equal to n, so now it's actually going to run from 0 till 8, that is exactly"
+      },
+      {
+        "start": 2864.3,
+        "end": 2871.98,
+        "text": "what we can see from the figure also, okay, very simple stuff, now you might have done a lot of"
+      },
+      {
+        "start": 2871.98,
+        "end": 2879.1800000000003,
+        "text": "things, from this pattern you can see at every index, what is it saying, what is going to come at"
+      },
+      {
+        "start": 2879.18,
+        "end": 2888.7799999999997,
+        "text": "this index, if I talk about this index, what is going to come at this index, if you try to look"
+      },
+      {
+        "start": 2888.7799999999997,
+        "end": 2896.22,
+        "text": "at it carefully, you can see that if I imagine a wall over here, at the 4 corners, I imagine a wall,"
+      },
+      {
+        "start": 2896.2200000000003,
+        "end": 2909.5000000000005,
+        "text": "just draw a wall over here, okay, so if I imagine a wall at these 4 corners,"
+      },
+      {
+        "start": 2910.86,
+        "end": 2916.3,
+        "text": "what can you see, you can see that the value, this is a very important point and this only comes"
+      },
+      {
+        "start": 2916.3,
+        "end": 2923.1800000000003,
+        "text": "with observation, okay, you can see that the value at every particular cell is actually equal to"
+      },
+      {
+        "start": 2923.18,
+        "end": 2930.7799999999997,
+        "text": "the minimum distance from all the 4 walls, take any cell, if I take this cell, if I take this cell,"
+      },
+      {
+        "start": 2932.3799999999997,
+        "end": 2938.54,
+        "text": "so what is the value of this, what is the distance of this cell from left wall, from left wall,"
+      },
+      {
+        "start": 2938.54,
+        "end": 2946.46,
+        "text": "the distance is 1, 2, 3, 4, 5, from top wall the distance is 1, 2, 3, 4, 5, 6,"
+      },
+      {
+        "start": 2947.42,
+        "end": 2953.98,
+        "text": "from right wall the distance is 1, 2, 3, from bottom wall the distance is 1 and 2,"
+      },
+      {
+        "start": 2953.98,
+        "end": 2958.7,
+        "text": "what is the minimum of all of these things, 2, that is our answer over here,"
+      },
+      {
+        "start": 2962.3,
+        "end": 2967.58,
+        "text": "very cool stuff, try anything else, let's try for this one, what will come over here,"
+      },
+      {
+        "start": 2968.46,
+        "end": 2974.62,
+        "text": "so minimum of distance from the left wall is 1, from the above wall is 1, from the right wall is 1,"
+      },
+      {
+        "start": 2974.62,
+        "end": 2982.06,
+        "text": "2, 3, 4, 5, 6, 7, from the below wall is 1, 2, 3, 4, 5, 6, 7 also, minimum is 1,"
+      },
+      {
+        "start": 2982.7799999999997,
+        "end": 2987.9,
+        "text": "so answer will be 1 over here, similarly for 3 and 4 and whatever,"
+      },
+      {
+        "start": 2990.94,
+        "end": 2993.98,
+        "text": "now is it, isn't it simpler now or the previous question,"
+      },
+      {
+        "start": 2995.5,
+        "end": 3000.54,
+        "text": "so what are these 4 formulas that we are getting over here, if I'm talking about"
+      },
+      {
+        "start": 3001.5,
+        "end": 3009.82,
+        "text": "from the left, from the right, from up and from down, so at any cell you are at,"
+      },
+      {
+        "start": 3011.1,
+        "end": 3016.7799999999997,
+        "text": "what is the distance from the left of the wall for that cell, for the left of the wall,"
+      },
+      {
+        "start": 3017.58,
+        "end": 3020.62,
+        "text": "the distance is, I will just write it down over here, let's say,"
+      },
+      {
+        "start": 3021.58,
+        "end": 3027.66,
+        "text": "is actually not left right up down, I will write it clearly, so distances,"
+      },
+      {
+        "start": 3031.2599999999998,
+        "end": 3043.5,
+        "text": "from the left, from the right, from up and from down, you tell me, you tell me what is it,"
+      },
+      {
+        "start": 3044.3,
+        "end": 3051.1,
+        "text": "so if I'm at, if I'm at row number 6, mean I'm already down 6 times,"
+      },
+      {
+        "start": 3052.06,
+        "end": 3060.3,
+        "text": "so if I'm already down 6 times, down is going to be equal to the number of row, check for any case,"
+      },
+      {
+        "start": 3060.3,
+        "end": 3066.06,
+        "text": "if I'm talking about this one, so row number is 5 means there are 5 rows above it, 1, 2, 3, 4, 5,"
+      },
+      {
+        "start": 3066.06,
+        "end": 3071.5,
+        "text": "that's correct, so how many, sorry, what is the distance from the above wall, distance from the"
+      },
+      {
+        "start": 3071.5,
+        "end": 3077.74,
+        "text": "above wall is equal to the number of row, okay, what is the distance from the left wall,"
+      },
+      {
+        "start": 3078.46,
+        "end": 3082.22,
+        "text": "that is equal to the number of columns, so if you are at column number 3, so there are 3 over here,"
+      },
+      {
+        "start": 3082.22,
+        "end": 3086.78,
+        "text": "yeah, from the left wall, it's column, what is the distance from the right,"
+      },
+      {
+        "start": 3086.78,
+        "end": 3095.74,
+        "text": "it's going to be equal to my n means 8 minus total number of columns you have already had,"
+      },
+      {
+        "start": 3096.7000000000003,
+        "end": 3102.2200000000003,
+        "text": "okay, so if I'm talking about this thing, talking about this thing, so distance from right is"
+      },
+      {
+        "start": 3102.2200000000003,
+        "end": 3115.0200000000004,
+        "text": "3, 8 minus, no, 1 second, what is it going to be equal to, I think it's going to be equal to"
+      },
+      {
+        "start": 3115.98,
+        "end": 3125.74,
+        "text": "n minus distance from the right wall, which column you are at, yeah, which column you are at,"
+      },
+      {
+        "start": 3126.46,
+        "end": 3134.3,
+        "text": "so I'm already ahead, like these are like 5 columns ahead, okay, so this is going to be equal to"
+      },
+      {
+        "start": 3134.38,
+        "end": 3145.1800000000003,
+        "text": "this entire, oops, sorry, sorry, sorry, so 4, n is equal to 2 into n, 0, 1, 2, 3, 4, 5, 6, 7,"
+      },
+      {
+        "start": 3145.1800000000003,
+        "end": 3151.26,
+        "text": "so basically what I'm trying to say is, I need to figure out this value, 3, this is actually equal"
+      },
+      {
+        "start": 3151.26,
+        "end": 3158.46,
+        "text": "to entire 8 minus how many far you have already come, this is nothing but columns,"
+      },
+      {
+        "start": 3158.94,
+        "end": 3167.42,
+        "text": "okay, this is nothing but columns, so actually 8 minus 5, 3, that's true, 3, so n minus columns,"
+      },
+      {
+        "start": 3168.38,
+        "end": 3176.2200000000003,
+        "text": "similarly this is equal to n minus rows, okay, so if you're at 3 over here, this should give me 3,"
+      },
+      {
+        "start": 3176.2200000000003,
+        "end": 3181.42,
+        "text": "so total number of n is 8 minus how many rows you have already come, I have come 5 rows,"
+      },
+      {
+        "start": 3181.42,
+        "end": 3187.98,
+        "text": "should you give me 3, 1, 2, 3, that's correct, yeah, minimum of all of these is the answer,"
+      },
+      {
+        "start": 3189.42,
+        "end": 3193.58,
+        "text": "minimum of all of these is the answer, let's try to code this thing,"
+      },
+      {
+        "start": 3200.38,
+        "end": 3206.62,
+        "text": "okay, so let's try to code this thing, now I'm going to say that math dot minimum of,"
+      },
+      {
+        "start": 3206.62,
+        "end": 3213.1,
+        "text": "math dot you can use this math dot minimum function, sort of a thing, it's going to call"
+      },
+      {
+        "start": 3213.3399999999997,
+        "end": 3219.74,
+        "text": "minimum for four values, okay, so two values I can just write over here, row and column,"
+      },
+      {
+        "start": 3220.38,
+        "end": 3227.8199999999997,
+        "text": "then I can write n minus row and n minus column, that is it, let's try to print this,"
+      },
+      {
+        "start": 3228.46,
+        "end": 3234.46,
+        "text": "how simple was that, print for n is equal to 4, let me add a space as well, okay, let's add a nice"
+      },
+      {
+        "start": 3234.54,
+        "end": 3245.34,
+        "text": "space it looks pretty, looks pretty good, the question is how can we make this pattern from this,"
+      },
+      {
+        "start": 3246.3,
+        "end": 3252.2200000000003,
+        "text": "just do the opposite of it, here if you are printing math dot minimum value from the ball,"
+      },
+      {
+        "start": 3252.94,
+        "end": 3258.54,
+        "text": "so if it's saying me, you know, if it's showing me 0 and 1 and whatever this is,"
+      },
+      {
+        "start": 3259.2599999999998,
+        "end": 3270.46,
+        "text": "I can just say that this is equal to original n minus 1, okay, so I can say int original n is equal"
+      },
+      {
+        "start": 3270.46,
+        "end": 3278.54,
+        "text": "to n, so I can say original n minus the minimum one, that's it, so instead of 0 it will be 4 minus 0"
+      },
+      {
+        "start": 3278.54,
+        "end": 3283.34,
+        "text": "which is 4, instead of 1, it will be 4 minus 1 which is 3, instead of, you know,"
+      },
+      {
+        "start": 3284.06,
+        "end": 3289.42,
+        "text": "what would we have over here, over here we had 3, so instead of 3 it will be original,"
+      },
+      {
+        "start": 3290.6200000000003,
+        "end": 3298.86,
+        "text": "sorry, here we had what did we have, here we had 2, I think, 4, 3, yeah, so let's try it out,"
+      },
+      {
+        "start": 3302.2200000000003,
+        "end": 3308.94,
+        "text": "I run this, okay, so here you are getting an extra 0, but I need to do it, I had to do it like"
+      },
+      {
+        "start": 3309.02,
+        "end": 3313.9,
+        "text": "that way only, because that is the only way I could explain, you know, the distance from the ball,"
+      },
+      {
+        "start": 3313.9,
+        "end": 3318.3,
+        "text": "but now you can definitely modify it to, you know, sort of like ignore the 0 and have the number"
+      },
+      {
+        "start": 3318.3,
+        "end": 3323.42,
+        "text": "of rows as it has in this, no problem, so that's like a homework for you, now that you know the"
+      },
+      {
+        "start": 3323.42,
+        "end": 3327.5,
+        "text": "you know main concept and theorem, try to debug it, try to, you know, see how it's working internally"
+      },
+      {
+        "start": 3327.5,
+        "end": 3332.14,
+        "text": "and everything, but that's pretty much about it, all right, so you just need to change the number"
+      },
+      {
+        "start": 3332.14,
+        "end": 3337.18,
+        "text": "of rows and columns for it and change the formula a little bit maybe, all right, that's it,"
+      },
+      {
+        "start": 3337.82,
+        "end": 3340.4600000000005,
+        "text": "so isn't it cool, like we're able to solve these questions like this,"
+      },
+      {
+        "start": 3341.5800000000004,
+        "end": 3345.7400000000002,
+        "text": "so please make sure you follow these concepts, you know, the ones that I mentioned,"
+      },
+      {
+        "start": 3345.7400000000002,
+        "end": 3351.0200000000004,
+        "text": "number of rows, number of columns and what goes in every column, the formula, that's it,"
+      },
+      {
+        "start": 3352.2200000000003,
+        "end": 3356.78,
+        "text": "that's it, all right, well thanks a lot for watching, if you like this video, I want you to do a few"
+      },
+      {
+        "start": 3356.78,
+        "end": 3361.0200000000004,
+        "text": "things, okay, like I mentioned throughout this entire video, I know it might get a little annoying,"
+      },
+      {
+        "start": 3361.0200000000004,
+        "end": 3365.82,
+        "text": "but it's important so that many people can learn the truth about the courses, right, so"
+      },
+      {
+        "start": 3366.6200000000003,
+        "end": 3372.1400000000003,
+        "text": "like right now, comment, right now, like pause and comment, then after you have commented,"
+      },
+      {
+        "start": 3372.1400000000003,
+        "end": 3375.7400000000002,
+        "text": "now if you haven't subscribed already, subscribe, that's very important and"
+      },
+      {
+        "start": 3376.94,
+        "end": 3381.42,
+        "text": "next thing is in the description you can find dsa with kunal hashtag and whatever,"
+      },
+      {
+        "start": 3381.42,
+        "end": 3386.38,
+        "text": "so 60 days of dsa or dsa with kunal, if you write a tweet about it, the bot is automatically"
+      },
+      {
+        "start": 3386.38,
+        "end": 3390.38,
+        "text": "going to read, it's called learning in public, so make sure you check out the assignments as well,"
+      },
+      {
+        "start": 3390.38,
+        "end": 3394.3,
+        "text": "assignment link in the description below, so you can do the assignments, please do these things,"
+      },
+      {
+        "start": 3394.3,
+        "end": 3398.78,
+        "text": "please share, please share the good work that you're doing and please share if you're learning"
+      },
+      {
+        "start": 3398.78,
+        "end": 3403.5800000000004,
+        "text": "something new because that will create awareness, okay, so this great free course will reach"
+      },
+      {
+        "start": 3403.5800000000004,
+        "end": 3408.1400000000003,
+        "text": "as many people as it can and all your honest reviews will go over there as well, please share"
+      },
+      {
+        "start": 3408.1400000000003,
+        "end": 3412.38,
+        "text": "your honest views and please do all these things that I've just mentioned, it will really support"
+      },
+      {
+        "start": 3412.38,
+        "end": 3416.7000000000003,
+        "text": "the work that I do, I don't need any money from the students or whatever, all the courses would be"
+      },
+      {
+        "start": 3416.7000000000003,
+        "end": 3421.26,
+        "text": "free, this is the way I want you to support me, okay, so please make sure you do it right now once you"
+      },
+      {
+        "start": 3421.42,
+        "end": 3427.5,
+        "text": "have watched the video, and yeah, share about it with your friends and we will see you in the next one,"
+      },
+      {
+        "start": 3427.5,
+        "end": 3431.98,
+        "text": "bye, also check out the links in the description, you can follow us on socials, that is also going to be a big support."
+      }
+    ],
+    "summary": "The meeting transcript appears to be a video introduction to a course on data structures and algorithms in Java, with a focus on patterns and problem-solving skills. The speaker promotes their course and encourages viewers to subscribe and share the content. The video aims to teach viewers how to solve patterns using a specific trick, which involves breaking down the problem into steps and using loops. The speaker emphasizes the importance of patterns in programming and how they can help improve thought processes.",
+    "key_decisions": [],
+    "action_items": [
+      {
+        "task": "Check out the course links in the description",
+        "owner": "Unspecified",
+        "due": "Unspecified"
+      },
+      {
+        "task": "Subscribe to the channel and share the content",
+        "owner": "Unspecified",
+        "due": "Unspecified"
+      }
+    ]
+  }
+]
